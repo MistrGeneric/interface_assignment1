@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PolyU Design • Competition / Award Subsidy Scheme Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background-color: #FAF8F5; color: #1E293B; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="min-h-screen antialiased bg-[#FAF8F5] text-[#1E293B]">
+
+  <!-- ===================================================================== -->
+  <!-- SCREEN 1: 1 Log In (Default Visible Screen)                           -->
+  <!-- ===================================================================== -->
+  <section id="screen-1" aria-label="PolyU NetID Sign-In" class="min-h-screen flex flex-col justify-between bg-[#FAF8F5]">
+    <header class="w-full bg-[#FFFFFF] border-b border-[#EAE6DF] px-[24px] py-[16px] flex items-center justify-between">
+      <div class="flex items-center gap-[16px]">
+        <div class="w-[36px] h-[36px] rounded-[8px] bg-[#9A3B1E] text-[#FFFFFF] font-bold text-[14px] flex items-center justify-center shadow-sm">SD</div>
+        <div>
+          <div class="flex items-center gap-[8px]">
+            <span class="font-bold text-[#0F172A] text-[14px]">PolyU Design</span>
+            <span class="px-[8px] py-[4px] text-[11px] font-semibold rounded-full bg-[#F1F5F9] text-[#475569] border border-[#E2E8F0]">AY 2026/2027</span>
+          </div>
+          <p class="text-[12px] text-[#525E70]">Competition &amp; Award Subsidy Scheme</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-[16px]">
+        <div class="text-[12px] font-medium text-[#525E70] flex items-center gap-[8px]">
+          <span class="text-[#0F172A] font-semibold">EN</span>
+          <span class="text-[#CBD5E1]" aria-hidden="true">|</span>
+          <button type="button" id="btn-lang-zh" class="hover:text-[#0F172A] rounded-[4px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">繁體</button>
+        </div>
+        <div class="w-[32px] h-[32px] rounded-full bg-[#9A3B1E] text-[#FFFFFF] flex items-center justify-center text-[12px] font-bold" aria-hidden="true">ID</div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex items-center justify-center px-[16px] py-[40px]">
+      <div class="w-full max-w-[1024px] grid grid-cols-1 lg:grid-cols-12 gap-[24px] items-stretch">
+        <!-- Left Brand Card -->
+        <div class="lg:col-span-5 rounded-[16px] bg-gradient-to-br from-[#FFF5F0] via-[#FAF7F4] to-[#EFF4FA] border border-[#EAE6DF] p-[24px] flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="flex items-start gap-[16px] mb-[24px]">
+              <div class="w-[40px] h-[40px] rounded-[12px] bg-[#9A3B1E] text-[#FFFFFF] flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+                <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l9-5-9-5-9 5 9 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
+              </div>
+              <div>
+                <h2 class="text-[14px] font-bold text-[#0F172A] leading-snug">The Hong Kong Polytechnic University</h2>
+                <p class="text-[10px] font-bold tracking-wider uppercase text-[#9A3B1E] mt-[4px]">School of Design &bull; Jockey Club Innovation Tower</p>
+              </div>
+            </div>
+
+            <h1 class="text-[28px] font-extrabold text-[#0F172A] tracking-tight leading-tight mb-[16px]">
+              Design Competition &amp; Award Subsidy Scheme
+            </h1>
+            <p class="text-[13px] text-[#475569] leading-relaxed mb-[24px]">
+              Empowering PolyU SD creators to compete globally. Direct institutional grant coverage for registration, fabrication, and travel claims across premier design stages.
+            </p>
+
+            <!-- JCIT Visual Card -->
+            <div class="relative rounded-[12px] overflow-hidden border border-[#E2E8F0] bg-[#0F172A] h-[176px] mb-[24px] shadow-inner">
+              <svg viewBox="0 0 400 180" class="w-full h-full object-cover" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of Jockey Club Innovation Tower">
+                <defs>
+                  <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#DBEAFE"/><stop offset="100%" stop-color="#F1F5F9"/></linearGradient>
+                  <linearGradient id="towerGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E2E8F0"/><stop offset="100%" stop-color="#94A3B8"/></linearGradient>
+                </defs>
+                <rect width="400" height="180" fill="url(#skyGrad)"/>
+                <polygon points="30,180 75,20 260,35 230,180" fill="#B85335" opacity="0.9"/>
+                <polygon points="85,180 120,25 310,45 275,180" fill="url(#towerGrad)"/>
+                <g stroke="#475569" stroke-width="1.2" opacity="0.55">
+                  <line x1="95" y1="55" x2="298" y2="68"/><line x1="90" y1="75" x2="292" y2="88"/>
+                  <line x1="86" y1="95" x2="287" y2="108"/><line x1="82" y1="115" x2="282" y2="128"/>
+                  <line x1="78" y1="135" x2="278" y2="148"/><line x1="145" y1="30" x2="115" y2="180"/>
+                  <line x1="185" y1="34" x2="155" y2="180"/><line x1="225" y1="38" x2="195" y2="180"/>
+                </g>
+              </svg>
+              <div class="absolute inset-x-0 bottom-0 p-[16px] bg-gradient-to-t from-[#0F172A]/85 to-transparent flex items-end justify-between gap-[8px]">
+                <div class="bg-[#9A3B1E] text-[#FFFFFF] px-[8px] py-[4px] rounded-[6px] text-[10px] font-bold tracking-wide shadow">JOCKEY CLUB INNOVATION TOWER (V)</div>
+                <span class="text-[#FFFFFF] text-[11px] font-medium drop-shadow">Hung Hom, Kowloon</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-[#FFFFFF]/90 border border-[#EAE6DF] rounded-[12px] p-[16px]">
+            <div class="flex items-center justify-between mb-[8px]">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-[#525E70]">Supported Award Platforms</span>
+              <span class="text-[10px] font-semibold text-[#9A3B1E]">Tier 1 &amp; Tier 2 Categories</span>
+            </div>
+            <div class="flex flex-wrap gap-[8px]">
+              <span class="px-[8px] py-[4px] rounded-[6px] bg-[#FFFFFF] border border-[#E2E8F0] text-[11px] font-medium text-[#334155]">Red Dot Design Award</span>
+              <span class="px-[8px] py-[4px] rounded-[6px] bg-[#FFFFFF] border border-[#E2E8F0] text-[11px] font-medium text-[#334155]">iF Design Awards</span>
+              <span class="px-[8px] py-[4px] rounded-[6px] bg-[#FFFFFF] border border-[#E2E8F0] text-[11px] font-medium text-[#334155]">D&amp;AD New Blood</span>
+              <span class="px-[8px] py-[4px] rounded-[6px] bg-[#FFFFFF] border border-[#E2E8F0] text-[11px] font-medium text-[#334155]">Golden Pin</span>
+              <span class="px-[8px] py-[4px] rounded-[6px] bg-[#FFFFFF] border border-[#E2E8F0] text-[11px] font-medium text-[#334155]">Core77</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right NetID Form -->
+        <div class="lg:col-span-7 rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[32px] flex flex-col justify-center shadow-sm">
+          <div class="max-w-[448px] w-full mx-auto">
+            <p class="text-[11px] font-bold uppercase tracking-widest text-[#525E70] mb-[8px]">Central Authentication Service</p>
+            <h2 class="text-[24px] font-extrabold text-[#0F172A] mb-[24px]">PolyU NetID Sign-In</h2>
+
+            <form id="login-form" class="space-y-[24px]" novalidate>
+              <div>
+                <label for="login-netid" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">PolyU NetID / Student ID <span class="text-[#9A3B1E]">*</span></label>
+                <input id="login-netid" type="text" value="22084931D" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[14px] text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between mb-[8px]">
+                  <label for="login-password" class="block text-[12px] font-semibold text-[#334155]">NetPassword <span class="text-[#9A3B1E]">*</span></label>
+                  <button type="button" id="btn-forgot-pw" class="text-[12px] font-semibold text-[#9A3B1E] hover:underline rounded-[4px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Forgot NetPassword?</button>
+                </div>
+                <div class="relative">
+                  <input id="login-password" type="password" value="DesignExcellence#2026" required class="w-full px-[16px] pr-[64px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[14px] text-[#0F172A] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                  <button type="button" id="btn-toggle-login-pw" aria-pressed="false" class="absolute inset-y-0 right-[8px] px-[8px] flex items-center text-[#525E70] hover:text-[#0F172A] text-[12px] font-semibold rounded-[4px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Show</button>
+                </div>
+              </div>
+
+              <div class="space-y-[8px]">
+                <label for="login-kiosk" class="flex items-start gap-[8px] cursor-pointer">
+                  <input id="login-kiosk" type="checkbox" checked class="mt-[4px] w-[16px] h-[16px] rounded-[4px] accent-[#9A3B1E] focus-visible:ring-2 focus-visible:ring-[#9A3B1E]" />
+                  <span class="text-[12px] text-[#475569]"><strong class="text-[#1E293B]">Secure Kiosk Session:</strong> Enable automatic session termination upon 15 minutes of inactivity.</span>
+                </label>
+                <label for="login-aup" class="flex items-start gap-[8px] cursor-pointer">
+                  <input id="login-aup" type="checkbox" checked class="mt-[4px] w-[16px] h-[16px] rounded-[4px] accent-[#9A3B1E] focus-visible:ring-2 focus-visible:ring-[#9A3B1E]" />
+                  <span class="text-[12px] text-[#475569]">I agree to PolyU ITS Acceptable Use Policy and acknowledge submission veracity for the 2026/27 Award Subsidy Scheme.</span>
+                </label>
+              </div>
+
+              <div id="login-error" role="alert" aria-live="polite" class="hidden rounded-[8px] bg-[#FEF2F2] border border-[#FECACA] px-[16px] py-[8px] text-[12px] font-medium text-[#B91C1C]"></div>
+
+              <button type="submit" class="w-full py-[16px] px-[16px] rounded-[12px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] font-semibold text-[14px] flex items-center justify-center gap-[8px] transition shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">
+                <span>Sign In via PolyU NetID</span><span aria-hidden="true">&rarr;</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="w-full bg-[#FFFFFF] border-t border-[#EAE6DF] px-[24px] py-[16px] text-[12px] text-[#525E70] flex flex-col sm:flex-row items-center justify-between gap-[8px]">
+      <div>&copy; 2026 The Hong Kong Polytechnic University. School of Design. &bull; All rights reserved.</div>
+      <div class="flex items-center gap-[16px]">
+        <span>IT Helpdesk: +852 2766 5900</span>
+        <span class="text-[#CBD5E1]" aria-hidden="true">|</span>
+        <button type="button" data-go="screen-7" class="hover:text-[#0F172A] underline rounded-[4px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Scheme Guidelines</button>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- AUTHENTICATED APP SHELL (Screens 2 - 9 & Drafts)                      -->
+  <!-- ===================================================================== -->
+  <div id="app-shell" class="hidden min-h-screen flex">
+    <!-- Dark Navy Sidebar -->
+    <aside aria-label="Portal Navigation Sidebar" class="w-[256px] bg-[#1A2233] text-[#CBD5E1] flex flex-col justify-between shrink-0 sticky top-0 h-screen select-none">
+      <div class="p-[16px] space-y-[24px] overflow-y-auto">
+        <div class="flex items-center justify-between px-[4px]">
+          <div class="flex items-center gap-[8px]">
+            <div class="w-[32px] h-[32px] rounded-[8px] bg-[#9A3B1E] text-[#FFFFFF] font-bold text-[12px] flex items-center justify-center">SD</div>
+            <div>
+              <div class="text-[#FFFFFF] font-bold text-[14px] leading-tight">PolyU Design</div>
+              <div class="text-[10px] tracking-wider uppercase text-[#94A3B1]">Subsidy Portal</div>
+            </div>
+          </div>
+          <button type="button" data-go="screen-1" aria-label="Sign Out" title="Sign Out" class="p-[8px] rounded-[8px] text-[#94A3B8] hover:text-[#FFFFFF] hover:bg-[#253047] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">
+            <svg class="w-[16px] h-[16px]" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
+          </button>
+        </div>
+
+        <button type="button" data-go="screen-4" class="w-full py-[8px] px-[16px] rounded-full bg-[#FFFFFF] hover:bg-[#F1F5F9] text-[#9A3B1E] font-bold text-[12px] flex items-center justify-center gap-[8px] shadow-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF] focus-visible:ring-offset-2 focus-visible:ring-offset-[#1A2233]">
+          <span class="w-[16px] h-[16px] rounded-full border-2 border-[#9A3B1E] flex items-center justify-center text-[11px] leading-none font-extrabold" aria-hidden="true">+</span>
+          <span>Submit New Claim</span>
+        </button>
+
+        <nav aria-label="Main Menu" class="space-y-[16px]">
+          <div>
+            <p class="px-[8px] text-[10px] font-bold tracking-wider uppercase text-[#94A3B8] mb-[8px]">Main Menu</p>
+            <div class="space-y-[4px]">
+              <button type="button" data-nav="screen-2" data-go="screen-2" class="nav-item w-full flex items-center gap-[12px] px-[12px] py-[8px] rounded-[8px] text-[12px] font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">
+                <span>Overview</span>
+              </button>
+
+              <div>
+                <button type="button" data-nav="applications-group" data-go="screen-3" class="nav-item w-full flex items-center justify-between px-[12px] py-[8px] rounded-[8px] text-[12px] font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">
+                  <span>My Applications</span>
+                  <span class="px-[8px] py-[2px] rounded-[4px] bg-[#FFFFFF]/15 text-[10px] font-bold text-[#FFFFFF]">3</span>
+                </button>
+                <div class="mt-[4px] ml-[12px] pl-[12px] border-l border-[#334155] space-y-[4px]">
+                  <button type="button" data-nav="screen-3,screen-6" data-go="screen-3" class="nav-subitem w-full text-left px-[8px] py-[8px] rounded-[8px] text-[12px] font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">Applications Overview</button>
+                  <button type="button" data-nav="screen-4,screen-5" data-go="screen-4" class="nav-subitem w-full text-left px-[8px] py-[8px] rounded-[8px] text-[12px] font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">New Application</button>
+                  <button type="button" data-nav="screen-drafts" data-go="screen-drafts" class="nav-subitem w-full flex items-center justify-between px-[8px] py-[8px] rounded-[8px] text-[12px] font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">
+                    <span>Drafts</span>
+                    <span class="px-[8px] py-[2px] rounded-[4px] bg-[#FFFFFF]/15 text-[10px] font-semibold text-[#FFFFFF]">2</span>
+                  </button>
+                </div>
+              </div>
+
+              <button type="button" data-nav="screen-7" data-go="screen-7" class="nav-item w-full text-left px-[12px] py-[8px] rounded-[8px] text-[12px] font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">Scheme Guidelines</button>
+            </div>
+          </div>
+
+          <div>
+            <p class="px-[8px] text-[10px] font-bold tracking-wider uppercase text-[#94A3B8] mb-[8px]">Support</p>
+            <button type="button" data-nav="screen-8" data-go="screen-8" class="nav-item w-full text-left px-[12px] py-[8px] rounded-[8px] text-[12px] font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">Support &amp; FAQ</button>
+          </div>
+        </nav>
+      </div>
+
+      <div class="p-[16px] border-t border-[#1E293B] space-y-[8px]">
+        <p class="px-[8px] text-[10px] font-bold tracking-wider uppercase text-[#94A3B8]">My Account</p>
+        <button type="button" data-nav="screen-9" data-go="screen-9" class="nav-item w-full text-left px-[12px] py-[8px] rounded-[8px] text-[12px] font-medium transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">Student Academic Profile</button>
+        <button type="button" data-go="screen-9" class="w-full text-left flex items-center gap-[8px] px-[8px] py-[8px] rounded-[8px] hover:bg-[#253047] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">
+          <span class="w-[32px] h-[32px] rounded-full bg-[#FEF3C7] text-[#9A3B1E] font-bold text-[12px] flex items-center justify-center border border-[#FDE68A] shrink-0" aria-hidden="true">CC</span>
+          <span class="min-w-0 block">
+            <span class="block text-[12px] font-semibold text-[#FFFFFF] truncate">Chloe Cheung</span>
+            <span id="sidebar-netid" class="block text-[10px] text-[#94A3B8] truncate">NetID: 22084931D &bull; Yr 3</span>
+          </span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-[#FFFFFF] border-b border-[#EAE6DF] px-[24px] py-[16px] flex items-center justify-between gap-[16px] sticky top-0 z-20">
+        <div class="relative w-full max-w-[448px]">
+          <label for="global-search-input" class="sr-only">Search subsidy claims, competition guidelines, or reference codes</label>
+          <input id="global-search-input" type="text" placeholder="Search subsidy claims, competition guidelines, reference codes..." class="w-full px-[16px] py-[8px] rounded-[8px] bg-[#F4F6F9] border border-[#CBD5E1] text-[12px] text-[#1E293B] placeholder-[#525E70] focus:outline-none focus:bg-[#FFFFFF] focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+        </div>
+        <button type="button" data-go="screen-3" aria-label="View claim notifications" class="relative p-[8px] rounded-[8px] text-[#475569] hover:bg-[#F1F5F9] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">
+          <svg class="w-[20px] h-[20px]" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>
+          <span class="absolute top-[8px] right-[8px] w-[8px] h-[8px] rounded-full bg-[#DC2626] ring-2 ring-[#FFFFFF]" aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <main class="flex-1 p-[24px] lg:p-[32px] max-w-[1152px] w-full mx-auto">
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 2: 2 Dashboard                                           -->
+        <!-- =============================================================== -->
+        <section id="screen-2" aria-label="Dashboard Overview" class="hidden space-y-[24px]">
+          <div class="rounded-[12px] bg-[#FFF6F4] border border-[#F3D5C8] p-[16px] flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+            <div class="text-[12px]">
+              <span class="px-[8px] py-[4px] rounded-[4px] bg-[#9A3B1E] text-[#FFFFFF] font-bold text-[10px] uppercase tracking-wider mr-[8px]">Urgent Action Required</span>
+              <span class="font-semibold text-[#0F172A]">Claim #CS-2026-089</span>
+              <span class="text-[#475569]"> &bull; Red Dot Award: Design Concept 2026: Upload Receipts, Bank Account &amp; Shipping Documentation</span>
+            </div>
+            <div class="flex items-center gap-[8px] shrink-0">
+              <button type="button" data-open-receipt="#CS-2026-089" class="px-[16px] py-[8px] rounded-[8px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Upload Receipts Now</button>
+              <button type="button" data-overview-select="#CS-2026-089" data-go="screen-3" class="px-[16px] py-[8px] rounded-[8px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[#334155] text-[12px] font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Details</button>
+            </div>
+          </div>
+
+          <div class="rounded-[16px] bg-gradient-to-br from-[#FDF3EE] via-[#FFF9F6] to-[#FFFFFF] border border-[#F2DFD5] p-[24px] shadow-sm space-y-[24px]">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-[16px]">
+              <div>
+                <h1 class="text-[28px] font-extrabold text-[#0F172A] tracking-tight">Good morning, Chloe Cheung</h1>
+                <p class="text-[12px] text-[#475569] mt-[4px]">Next Batch: <strong class="text-[#0F172A]">31 Oct 2026</strong> <span class="text-[#9A3B1E] font-semibold">(Cut-off in 9 days)</span></p>
+              </div>
+              <div class="flex flex-wrap items-center gap-[8px]">
+                <button type="button" id="btn-start-new-app" data-go="screen-4" class="px-[16px] py-[8px] rounded-[12px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-bold flex items-center gap-[8px] shadow-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">
+                  <span>+ Start New Application</span>
+                </button>
+                <button type="button" data-go="screen-3" class="px-[16px] py-[8px] rounded-[12px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[#334155] text-[12px] font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">
+                  Track Existing Claim
+                </button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-[16px]">
+              <div class="rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] flex flex-col justify-between">
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-wider text-[#525E70]">Annual Allocation Cap</p>
+                  <p class="text-[24px] font-extrabold text-[#0F172A] mt-[4px] tabular-nums">HK$ 14,200</p>
+                  <p class="text-[11px] text-[#525E70] mt-[4px]">Remaining of HK$ 20,000 maximum</p>
+                </div>
+                <div class="mt-[16px]">
+                  <div class="w-full h-[8px] rounded-full bg-[#E2E8F0] overflow-hidden flex">
+                    <div class="bg-[#9A3B1E] h-full" style="width: 13%"></div>
+                    <div class="bg-[#F59E0B] h-full" style="width: 16%"></div>
+                  </div>
+                  <div class="flex items-center justify-between text-[10px] text-[#525E70] mt-[8px]">
+                    <span>Claimed HK$ 2.6k</span><span>Pending HK$ 3.2k</span><span class="font-semibold text-[#334155]">Available 71%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] flex flex-col justify-between">
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-wider text-[#525E70]">Active Claims Pipeline</p>
+                  <p class="text-[24px] font-extrabold text-[#0F172A] mt-[4px]">3 In Progress</p>
+                </div>
+                <div class="grid grid-cols-3 gap-[8px] pt-[16px] mt-[16px] border-t border-[#F1F5F9] text-center">
+                  <button type="button" data-go="screen-3" class="hover:bg-[#F8FAFC] rounded-[8px] p-[8px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]"><span class="block text-[14px] font-bold text-[#0F172A]">3</span><span class="block text-[10px] text-[#525E70]">In Process</span></button>
+                  <button type="button" data-go="screen-3" class="hover:bg-[#F8FAFC] rounded-[8px] p-[8px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]"><span class="block text-[14px] font-bold text-[#0F172A]">1</span><span class="block text-[10px] text-[#525E70]">Reimbursed</span></button>
+                  <button type="button" data-go="screen-drafts" class="hover:bg-[#F8FAFC] rounded-[8px] p-[8px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]"><span class="block text-[14px] font-bold text-[#0F172A]">2</span><span class="block text-[10px] text-[#525E70]">Draft</span></button>
+                </div>
+              </div>
+
+              <div class="rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] flex flex-col justify-between">
+                <div>
+                  <p class="text-[10px] font-bold uppercase tracking-wider text-[#525E70]">Disbursed To Date</p>
+                  <p class="text-[24px] font-extrabold text-[#0F172A] mt-[4px] tabular-nums">HK$ 2,600</p>
+                  <p class="text-[11px] text-[#525E70] mt-[4px]">Auto-credit via PolyU Finance &bull; 1 Case Closed</p>
+                </div>
+                <div class="mt-[16px] rounded-[8px] bg-[#FAF8F5] border border-[#EAE6DF] p-[8px] flex items-center justify-between gap-[8px]">
+                  <div>
+                    <p id="dash-bank-summary" class="text-[11px] font-bold text-[#1E293B]">HSBC Hong Kong <span class="text-[#525E70] font-normal">&bull;&bull; 4812</span></p>
+                    <p class="text-[10px] text-[#525E70]">Validated Autopay Account</p>
+                  </div>
+                  <button type="button" data-go="screen-9" class="text-[11px] font-semibold text-[#9A3B1E] hover:underline rounded-[4px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Modify</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- My Applications & Claim Tracker -->
+          <div class="space-y-[16px]">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+              <div>
+                <h2 class="text-[18px] font-extrabold text-[#0F172A]">My Applications &amp; Claim Tracker</h2>
+                <p class="text-[12px] text-[#525E70]">Multi-tier progress from faculty sign-off to direct account credit.</p>
+              </div>
+              <div class="flex flex-wrap gap-[8px] bg-[#FFFFFF] border border-[#EAE6DF] rounded-[12px] p-[4px]">
+                <button type="button" data-dash-filter="all" class="dash-filter px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold bg-[#1A2233] text-[#FFFFFF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">All (3)</button>
+                <button type="button" data-dash-filter="action" class="dash-filter px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold text-[#475569] hover:bg-[#F1F5F9] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Action Needed (1)</button>
+                <button type="button" data-dash-filter="review" class="dash-filter px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold text-[#475569] hover:bg-[#F1F5F9] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Faculty Review (1)</button>
+                <button type="button" data-dash-filter="approved" class="dash-filter px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold text-[#475569] hover:bg-[#F1F5F9] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Approved (1)</button>
+              </div>
+            </div>
+
+            <div id="dashboard-claims-list" class="space-y-[16px]">
+              <div data-claim-cat="action" class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-start justify-between gap-[16px]">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-[8px] text-[10px]">
+                      <span class="px-[8px] py-[4px] rounded-[4px] bg-[#FFE4E6] text-[#9F1239] font-bold uppercase">Flow 4: Verification Queue</span>
+                      <span class="px-[8px] py-[4px] rounded-[4px] bg-[#F1F5F9] text-[#475569] font-semibold">Tier 1 International</span>
+                      <span class="text-[#525E70]">#CS-2026-089 &bull; Submitted 08 Oct</span>
+                    </div>
+                    <h3 class="text-[16px] font-bold text-[#0F172A] mt-[8px]">Red Dot Award: Design Concept 2026</h3>
+                    <p class="text-[12px] text-[#525E70] mt-[4px]">Awaiting Receipts &amp; Bank Account Documentation &bull; Endorsed by <strong class="text-[#334155]">Prof. Keith Tam</strong></p>
+                  </div>
+                  <div class="flex flex-col md:items-end gap-[8px] shrink-0">
+                    <div class="md:text-right">
+                      <p class="text-[20px] font-extrabold text-[#0F172A] tabular-nums">HK$ 3,200</p>
+                      <p class="text-[11px] text-[#525E70]">Entrance HK$ 2.5k + Shipping HK$ 700</p>
+                    </div>
+                    <div class="flex items-center gap-[8px]">
+                      <button type="button" data-open-receipt="#CS-2026-089" class="px-[16px] py-[8px] rounded-[8px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Upload Receipts &amp; Bank Details</button>
+                      <button type="button" data-overview-select="#CS-2026-089" data-go="screen-3" class="px-[16px] py-[8px] rounded-[8px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[#334155] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">View Endorsement</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div data-claim-cat="review" class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-start justify-between gap-[16px]">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-[8px] text-[10px]">
+                      <span class="px-[8px] py-[4px] rounded-[4px] bg-[#FEF3C7] text-[#92400E] font-bold uppercase">Flow 3: Pending Endorsement</span>
+                      <span class="px-[8px] py-[4px] rounded-[4px] bg-[#F1F5F9] text-[#475569] font-semibold">Tier 1 International</span>
+                      <span class="text-[#525E70]">#CS-2026-094 &bull; Submitted 18 Oct</span>
+                    </div>
+                    <h3 class="text-[16px] font-bold text-[#0F172A] mt-[8px]">D&amp;AD New Blood Awards 2026</h3>
+                    <p class="text-[12px] text-[#525E70] mt-[4px]">Under Merit Review by Dr. Sarah Wong (Programme Leader)</p>
+                  </div>
+                  <div class="flex flex-col md:items-end gap-[8px] shrink-0">
+                    <div class="md:text-right">
+                      <p class="text-[20px] font-extrabold text-[#0F172A] tabular-nums">HK$ 2,600</p>
+                      <p class="text-[11px] text-[#525E70]">Per Student Cap: HK$ 866.67</p>
+                    </div>
+                    <button type="button" data-overview-select="#CS-2026-094" data-go="screen-3" class="px-[16px] py-[8px] rounded-[8px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[#334155] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Edit Claim Details</button>
+                  </div>
+                </div>
+              </div>
+
+              <div data-claim-cat="approved" class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-start justify-between gap-[16px]">
+                  <div>
+                    <div class="flex flex-wrap items-center gap-[8px] text-[10px]">
+                      <span class="px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] font-bold uppercase">Flow 4: Payout Processed &amp; Case Closed</span>
+                      <span class="px-[8px] py-[4px] rounded-[4px] bg-[#F1F5F9] text-[#475569] font-semibold">Tier 2 Regional</span>
+                      <span class="text-[#525E70]">#CS-2026-072 &bull; Authorized 14 Oct</span>
+                    </div>
+                    <h3 class="text-[16px] font-bold text-[#0F172A] mt-[8px]">HKDA Global Design Awards 2026 — Student Category</h3>
+                    <p class="text-[12px] text-[#525E70] mt-[4px]">Payout Disbursed via Autopay &bull; Case Ref: VCH-2026-SD-881 (Archived)</p>
+                  </div>
+                  <div class="flex flex-col md:items-end gap-[8px] shrink-0">
+                    <div class="md:text-right">
+                      <p class="text-[20px] font-extrabold text-[#0F172A] tabular-nums">HK$ 1,800</p>
+                      <p class="text-[11px] font-semibold text-[#047857]">100% Eligible Fee Disbursed</p>
+                    </div>
+                    <button type="button" data-toast="Payment Voucher VCH-2026-SD-881 downloaded (PDF)." class="px-[16px] py-[8px] rounded-[8px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[#334155] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Payment Voucher</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[24px]">
+            <div>
+              <p class="text-[10px] font-bold uppercase tracking-wider text-[#9A3B1E]">Scheme Guidelines</p>
+              <h2 class="text-[18px] font-extrabold text-[#0F172A] mt-[4px]">Subsidy Scheme Application Stages</h2>
+              <p class="text-[12px] text-[#475569] mt-[4px]">Eligible full-time students receive a <strong class="text-[#0F172A]">100% full subsidy for entrance fees</strong> per approved entry, plus up to <strong class="text-[#0F172A]">HK$ 1,000 shipping allowance</strong> on prototypes.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[16px]">
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><p class="text-[10px] font-bold uppercase text-[#9A3B1E]">Stage 1: Eligibility</p><p class="text-[12px] font-bold text-[#0F172A] mt-[4px]">NetID SSO Verification</p></div>
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><p class="text-[10px] font-bold uppercase text-[#9A3B1E]">Stage 2: Submission</p><p class="text-[12px] font-bold text-[#0F172A] mt-[4px]">Filing &amp; Signed Declaration</p></div>
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><p class="text-[10px] font-bold uppercase text-[#9A3B1E]">Stage 3: Faculty Review</p><p class="text-[12px] font-bold text-[#0F172A] mt-[4px]">Academic Endorsement</p></div>
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><p class="text-[10px] font-bold uppercase text-[#9A3B1E]">Stage 4: Payout</p><p class="text-[12px] font-bold text-[#0F172A] mt-[4px]">Receipt Audit &amp; Autopay</p></div>
+            </div>
+            <div class="flex justify-end">
+              <button type="button" data-go="screen-7" class="px-[16px] py-[8px] rounded-[8px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Scheme Policy &amp; Terms</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 3: 3 Application Overview                                -->
+        <!-- =============================================================== -->
+        <section id="screen-3" aria-label="Applications Overview" class="hidden space-y-[24px]">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+            <div>
+              <div class="text-[12px] text-[#525E70] mb-[4px]">Portal &rsaquo; Claim Tracking &rsaquo; <span id="ov-breadcrumb-id" class="text-[#1E293B] font-semibold">#CS-2026-072</span></div>
+              <div class="flex items-center gap-[8px] mb-[4px]">
+                <span id="ov-stage-pill" class="px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] text-[10px] font-bold uppercase">Stage 4 &bull; Disbursed &amp; Completed</span>
+                <span id="ov-docket-sub" class="text-[12px] text-[#525E70]">Claim Docket #CS-2026-072</span>
+              </div>
+              <h1 class="text-[24px] font-extrabold text-[#0F172A] tracking-tight">Academic Endorsement &amp; Verification</h1>
+            </div>
+            <div class="rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] px-[16px] py-[8px] shadow-sm">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-[#525E70]">Portal Status</p>
+              <p id="ov-portal-status" class="text-[12px] font-bold text-[#0F172A]">Disbursed via Autopay</p>
+            </div>
+          </div>
+
+          <div class="space-y-[8px]">
+            <div class="flex items-center justify-between">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-[#475569]">Select Active Student Application</p>
+              <p class="text-[12px] text-[#525E70]">3 Applications on Record</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-[16px]">
+              <button type="button" data-overview-select="#CS-2026-094" id="ov-card-#CS-2026-094" class="ov-selector text-left rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] p-[16px] hover:border-[#9A3B1E] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">
+                <div class="flex items-center justify-between mb-[4px]"><span class="text-[11px] font-semibold text-[#525E70]">#CS-2026-094</span><span class="px-[8px] py-[2px] rounded-[4px] bg-[#FEF3C7] text-[#92400E] text-[10px] font-bold">STAGE 3</span></div>
+                <p class="text-[12px] font-bold text-[#0F172A]">D&amp;AD New Blood Awards 2026</p>
+                <div class="flex items-center justify-between mt-[16px] text-[12px]"><span class="font-bold">HK$ 2,600</span><span class="text-[#B45309]">&bull; Under Merit Review</span></div>
+              </button>
+              <button type="button" data-overview-select="#CS-2026-089" id="ov-card-#CS-2026-089" class="ov-selector text-left rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] p-[16px] hover:border-[#9A3B1E] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">
+                <div class="flex items-center justify-between mb-[4px]"><span class="text-[11px] font-semibold text-[#525E70]">#CS-2026-089</span><span class="px-[8px] py-[2px] rounded-[4px] bg-[#FEF3C7] text-[#9A3B1E] text-[10px] font-bold">STAGE 4 ACTION</span></div>
+                <p class="text-[12px] font-bold text-[#0F172A]">Red Dot Award: Design Concept 2026</p>
+                <div class="flex items-center justify-between mt-[16px] text-[12px]"><span class="font-bold">HK$ 3,200</span><span class="text-[#9A3B1E]">Upload Receipts &amp; Bank</span></div>
+              </button>
+              <button type="button" data-overview-select="#CS-2026-072" id="ov-card-#CS-2026-072" class="ov-selector text-left rounded-[12px] bg-[#FFFFFF] border-2 border-[#9A3B1E] p-[16px] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">
+                <div class="flex items-center justify-between mb-[4px]"><span class="text-[11px] font-semibold text-[#525E70]">#CS-2026-072</span><span class="px-[8px] py-[2px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] text-[10px] font-bold">DISBURSED</span></div>
+                <p class="text-[12px] font-bold text-[#0F172A]">HKDA Global Design Awards 2026</p>
+                <div class="flex items-center justify-between mt-[16px] text-[12px]"><span class="font-bold text-[#047857]">HK$ 1,800 Settled</span><span class="text-[#047857]">&#10003; Autopay Completed</span></div>
+              </button>
+            </div>
+          </div>
+
+          <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+            <div class="flex flex-wrap items-center gap-[8px] text-[12px]">
+              <span id="ov-detail-badge" class="px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] text-[10px] font-bold uppercase">Disbursed</span>
+              <span id="ov-detail-ref" class="text-[#525E70]">Ref: CS-2026-072 &bull; Submitted 14 Sep 2026, 09:20 HKT</span>
+              <span id="ov-detail-amount-pill" class="px-[8px] py-[4px] rounded-[4px] bg-[#F1F5F9] text-[#1E293B] font-bold text-[11px]">HK$ 1,800 Settled &amp; Disbursed</span>
+            </div>
+            <h2 id="ov-detail-title" class="text-[20px] font-extrabold text-[#0F172A]">HKDA Global Design Awards 2026 Submission Review</h2>
+            <p id="ov-detail-category" class="text-[12px] font-semibold text-[#9A3B1E]">Category: Environmental &amp; Spatial Design (Tier 1 Approved Regional Award)</p>
+            <p id="ov-detail-desc" class="text-[12px] text-[#475569]">All assessment milestones, faculty endorsement, finance verification, and HSBC autopay disbursement (HK$ 1,800) have been completed.</p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-[16px] pt-[8px] border-t border-[#F1F5F9]">
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><p class="text-[10px] font-bold uppercase text-[#525E70]">Assigned Faculty Endorser</p><p id="ov-detail-endorser" class="text-[12px] font-bold text-[#0F172A] mt-[4px]">Dr. Michael K. Tam</p></div>
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><p class="text-[10px] font-bold uppercase text-[#525E70]">Syllabus Guidance</p><p id="ov-detail-course" class="text-[12px] font-bold text-[#0F172A] mt-[4px]">SD2204 Spatial Exploration</p></div>
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><p class="text-[10px] font-bold uppercase text-[#525E70]">Registry Standing &amp; Cap</p><p class="text-[12px] font-bold text-[#047857] mt-[4px]">Tier 1 Verified (HK$ 14,200 left)</p></div>
+            </div>
+          </div>
+
+          <!-- Historical Registry -->
+          <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+              <div>
+                <span class="px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] text-[10px] font-bold uppercase">Historical Registry</span>
+                <h3 class="text-[18px] font-extrabold text-[#0F172A] mt-[4px]">Completed &amp; Disbursed Applications</h3>
+              </div>
+              <div>
+                <label for="history-search" class="sr-only">Search reimbursed application history</label>
+                <input id="history-search" type="text" placeholder="Search reimbursed history..." class="px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+              </div>
+            </div>
+            <div id="history-list" class="space-y-[16px]">
+              <div class="hist-item rounded-[12px] border border-[#EAE6DF] p-[16px] flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+                <div>
+                  <span class="px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] text-[10px] font-bold uppercase">Disbursed &amp; Closed</span>
+                  <h4 class="text-[14px] font-bold text-[#0F172A] mt-[4px]">HKDA Global Design Awards 2026 (#CS-2026-072)</h4>
+                  <p class="text-[11px] text-[#525E70]">Completed 14 Oct 2026 &bull; Autopay Ref #AP-2026-9812</p>
+                </div>
+                <div class="flex items-center gap-[16px]">
+                  <strong class="text-[14px] font-extrabold text-[#047857]">HK$ 1,800 Disbursed</strong>
+                  <button type="button" data-toast="Voucher #SD-SETTLE-2026-072 downloaded." class="px-[16px] py-[8px] rounded-[8px] bg-[#047857] hover:bg-[#065F46] text-[#FFFFFF] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] focus-visible:ring-offset-2">Download Voucher</button>
+                </div>
+              </div>
+              <div class="hist-item rounded-[12px] border border-[#EAE6DF] p-[16px] flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+                <div>
+                  <span class="px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] text-[10px] font-bold uppercase">Disbursed &amp; Closed</span>
+                  <h4 class="text-[14px] font-bold text-[#0F172A] mt-[4px]">Red Dot Award: Design Concept 2025 (#CS-2025-104)</h4>
+                  <p class="text-[11px] text-[#525E70]">Interaction &amp; UI/UX Design &bull; Tier 1 International</p>
+                </div>
+                <div class="flex items-center gap-[16px]">
+                  <strong class="text-[14px] font-extrabold text-[#047857]">HK$ 3,150 Disbursed</strong>
+                  <button type="button" data-toast="Voucher #SD-SETTLE-2025-104 downloaded." class="px-[16px] py-[8px] rounded-[8px] bg-[#047857] hover:bg-[#065F46] text-[#FFFFFF] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#047857] focus-visible:ring-offset-2">Download Voucher</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 4: 3A Before New Application                             -->
+        <!-- =============================================================== -->
+        <section id="screen-4" aria-label="Before You Begin Your Subsidy Application" class="hidden space-y-[24px]">
+          <div>
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-[#525E70] mb-[4px]">Portal / My Applications / New Application / <span class="text-[#9A3B1E]">Pre-Submission Orientation</span></div>
+            <h1 class="text-[30px] font-extrabold text-[#0F172A] tracking-tight">Before You Begin Your Subsidy Application</h1>
+            <p class="text-[12px] text-[#475569] mt-[4px]">PolyU Design Competition Subsidy (AY2025/26). Review eligibility rules, funding caps, and required milestones before starting.</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-[24px] items-start">
+            <div class="lg:col-span-8 space-y-[24px]">
+              <div class="rounded-[12px] bg-[#FDF4F0] border border-[#F3D5C8] px-[16px] py-[16px] flex items-center justify-between">
+                <div><p class="text-[10px] font-bold uppercase text-[#9A3B1E]">SSO Auto-Verified Profile</p><p class="text-[12px] font-bold text-[#0F172A]">Chloe Cheung (22084931D)</p></div>
+                <span class="px-[16px] py-[4px] rounded-full bg-[#FFFFFF] border border-[#EAE6DF] text-[11px] font-semibold">Year 3 BA (Hons) Design</span>
+              </div>
+
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] space-y-[16px] shadow-sm">
+                <h2 class="text-[16px] font-extrabold text-[#0F172A]">1. Academic &amp; Student Eligibility Scope</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-[16px] text-[12px]">
+                  <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px] space-y-[8px]">
+                    <p class="text-[10px] font-bold uppercase text-[#525E70]">Eligible Study Streams</p>
+                    <p>&#10003; <strong>Year 1:</strong> BA(Hons) Scheme in Design</p>
+                    <p>&#10003; <strong>Clusters &amp; Specialisms:</strong> Advertising, Info, Media, Environmental, Interior, Interaction, Product, Service, Social</p>
+                    <p>&#10003; <strong>Class of 2025:</strong> School projects within 1 yr</p>
+                  </div>
+                  <div class="rounded-[12px] bg-[#FFF1F2] border border-[#FECDD3] p-[16px] space-y-[8px] text-[#881337]">
+                    <p class="text-[10px] font-bold uppercase text-[#BE123C]">Explicit Ineligibilities</p>
+                    <p>&times; In-bound exchange students are not eligible</p>
+                    <p>&times; Entries with other SD/PolyU/external funding</p>
+                    <p>&times; Printing, publishing, credit card / bank fees</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] space-y-[16px] shadow-sm">
+                <h2 class="text-[16px] font-extrabold text-[#0F172A]">2. Subsidy Entitlement &amp; Financial Caps</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-[16px]">
+                  <div class="rounded-[12px] bg-[#FDF8F5] border border-[#F3D5C8] p-[16px]"><p class="text-[10px] font-bold text-[#9A3B1E]">COVERAGE A &bull; 100%</p><p class="text-[14px] font-bold mt-[4px]">Official Entrance Fee</p><p class="text-[11px] text-[#475569] mt-[4px]">Full subsidy per entry on a reimbursement basis.</p></div>
+                  <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><p class="text-[10px] font-bold text-[#525E70]">COVERAGE B &bull; MAX HK$1,000</p><p class="text-[14px] font-bold mt-[4px]">Prototype Shipping Allowance</p><p class="text-[11px] text-[#475569] mt-[4px]">Capped at HK$1,000 per entry with shipping receipt.</p></div>
+                </div>
+              </div>
+
+              <label for="pre-ack-check" class="rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] p-[16px] flex items-start gap-[16px] cursor-pointer shadow-sm">
+                <input id="pre-ack-check" type="checkbox" checked class="mt-[4px] w-[16px] h-[16px] rounded-[4px] accent-[#9A3B1E] focus-visible:ring-2 focus-visible:ring-[#9A3B1E]" />
+                <span class="text-[12px] text-[#334155] font-medium">I understand that academic endorsement must be sought in advance and that false representations will result in subsidy revokement.</span>
+              </label>
+            </div>
+
+            <div class="lg:col-span-4 space-y-[16px]">
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+                <div class="flex items-center justify-between">
+                  <h3 class="text-[16px] font-extrabold text-[#0F172A]">Readiness Checklist</h3>
+                  <span class="px-[8px] py-[4px] rounded-[6px] bg-[#9A3B1E] text-[#FFFFFF] text-[10px] font-bold">5/5 Ready</span>
+                </div>
+                <div class="space-y-[8px] text-[12px]">
+                  <div class="rounded-[8px] bg-[#FAF8F5] px-[16px] py-[8px] flex justify-between"><span>Student Enrolment</span><strong class="text-[#047857]">VERIFIED</strong></div>
+                  <div class="rounded-[8px] bg-[#FAF8F5] px-[16px] py-[8px] flex justify-between"><span>Annual Cap</span><strong class="text-[#9A3B1E]">HK$14,200 LEFT</strong></div>
+                  <div class="rounded-[8px] bg-[#FAF8F5] px-[16px] py-[8px] flex justify-between"><span>Shipping Limit</span><strong>MAX HK$1,000</strong></div>
+                </div>
+                <div class="space-y-[8px] pt-[8px]">
+                  <button type="button" id="btn-pre-next" class="w-full py-[16px] px-[16px] rounded-[12px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] font-bold text-[12px] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Next: Start New Application Form &rarr;</button>
+                  <button type="button" data-go="screen-2" class="w-full py-[8px] px-[16px] rounded-[12px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[#334155] font-semibold text-[12px] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">&larr; Save &amp; Return to Dashboard</button>
+                  <button type="button" data-go="screen-1" class="w-full py-[8px] px-[16px] rounded-[12px] bg-[#F1F5F9] hover:bg-[#E2E8F0] text-[#475569] font-semibold text-[12px] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Cancel</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 5: 3B New Application Form (Form SD-SUB-02b)             -->
+        <!-- =============================================================== -->
+        <section id="screen-5" aria-label="New Subsidy Application Form" class="hidden space-y-[24px]">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+            <div>
+              <div class="text-[12px] text-[#525E70] mb-[4px]">Portal / My Applications / <span class="text-[#1E293B] font-semibold">New Subsidy Claim (Form SD-SUB-02b)</span></div>
+              <h1 class="text-[28px] font-extrabold text-[#0F172A] tracking-tight">Competition / Award Subsidy Claim Application</h1>
+              <p class="text-[12px] text-[#475569] mt-[4px]">Application Ref: <strong>SD-2026-SUB-[AUTO]</strong> &bull; Remaining Quota: <strong class="text-[#9A3B1E]">HK$ 14,200</strong></p>
+            </div>
+            <button type="button" data-go="screen-7" class="px-[16px] py-[8px] rounded-[8px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[12px] font-semibold text-[#334155] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Scheme Policy Guidelines</button>
+          </div>
+
+          <form id="claim-form" class="space-y-[24px]" novalidate>
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+              <h2 class="text-[16px] font-extrabold text-[#0F172A] border-b border-[#F1F5F9] pb-[16px]">1. Applicant's Information</h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-[16px]">
+                <div>
+                  <label for="f-surname" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Surname (Eng) <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-surname" type="text" value="Cheung" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div>
+                  <label for="f-givenname" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Given Name (Eng) <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-givenname" type="text" value="Chloe" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div>
+                  <label for="f-studentid" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Student ID <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-studentid" type="text" value="22084931D" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div>
+                  <label for="f-email" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">PolyU Student Email <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-email" type="email" value="22084931d@connect.polyu.hk" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div>
+                  <label for="f-year" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Study Year &amp; Enrolment <span class="text-[#9A3B1E]">*</span></label>
+                  <select id="f-year" class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] bg-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]">
+                    <option value="Year 1">BA(Hons) Scheme in Design — Year 1</option>
+                    <option value="Year 2">Year 2 (Cluster)</option>
+                    <option value="Year 3" selected>Year 3 (BA Hons Specialism)</option>
+                    <option value="Year 4">Year 4 (BA Hons Specialism)</option>
+                    <option value="2025 Graduate">2025 Graduate (BA only)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="f-specialism" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Specialism / Cluster <span class="text-[#9A3B1E]">*</span></label>
+                  <select id="f-specialism" class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] bg-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]">
+                    <option>BA (Hons) in Advertising Design</option>
+                    <option selected>BA (Hons) in Information Design</option>
+                    <option>BA (Hons) in Media Design</option>
+                    <option>BA (Hons) in Environmental Design</option>
+                    <option>BA (Hons) in Interior Design</option>
+                    <option>BA (Hons) in Interaction Design</option>
+                    <option>BA (Hons) in Product Design</option>
+                    <option>BA (Hons) in Service Design</option>
+                    <option>BA (Hons) in Social Design</option>
+                  </select>
+                </div>
+                <div class="md:col-span-2">
+                  <label for="f-grad-prog" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Programme Name (2025 Graduate BA only)</label>
+                  <input id="f-grad-prog" type="text" disabled placeholder="Active when 2025 Graduate is selected" class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] bg-[#F8FAFC] text-[12px] disabled:opacity-60 focus:outline-none focus:ring-2 focus:ring-[#9A3B1E]" />
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+              <div class="flex items-center justify-between border-b border-[#F1F5F9] pb-[16px]">
+                <h2 class="text-[16px] font-extrabold text-[#0F172A]">2. Competition / Award's Information</h2>
+                <button type="button" id="btn-toggle-tier" aria-expanded="false" aria-controls="f-tier-select" class="text-[11px] font-semibold text-[#9A3B1E] hover:underline rounded-[4px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Select from Reference List</button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-[16px]">
+                <div class="md:col-span-2">
+                  <label for="f-comp-title" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Competition / Award Title <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-comp-title" type="text" value="Red Dot Award: Design Concept 2026" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                  <label for="f-tier-select" class="sr-only">Choose from Official Reference Competition List</label>
+                  <select id="f-tier-select" class="hidden mt-[8px] w-full px-[16px] py-[8px] rounded-[8px] border border-[#F3D5C8] bg-[#FDF4F0] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E]">
+                    <option value="">-- Choose from Official Reference Competition List --</option>
+                    <option value="Red Dot Award: Design Concept 2026|http://red-dot.org/">Red Dot</option>
+                    <option value="iF Student Design Award 2026|http://ifworlddesignguide.com/">iF Student Design Award</option>
+                    <option value="D&AD New Blood Awards 2026|http://www.dandad.org/en/new-blood-awards/">D&amp;AD New Blood Awards</option>
+                    <option value="DFA Design for Asia Awards 2026|https://dfaawards.com/en/index/">DFA Design for Asia Awards</option>
+                    <option value="James Dyson Award 2026|http://www.jamesdysonaward.org/">James Dyson Award</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="f-comp-url" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Official Competition URL <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-comp-url" type="url" value="https://www.red-dot.org/design-concept" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div>
+                  <label for="f-result-date" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Result Announcement Date <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-result-date" type="date" value="2026-12-15" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+              <h2 class="text-[16px] font-extrabold text-[#0F172A] border-b border-[#F1F5F9] pb-[16px]">3. Project Details</h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-[16px]">
+                <div class="md:col-span-2">
+                  <label for="f-proj-title" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Title of Project <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-proj-title" type="text" value="Aura: Generative Tactile Wayfinding System for Neurodivergent Commuters" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div>
+                  <label for="f-subject" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Subject Code &amp; Title <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-subject" type="text" value="SD3100 Capstone Studio" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div>
+                  <label for="f-tutor" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Endorsing Academic Leader / Tutor <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-tutor" type="text" value="Dr. Sarah Wong" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[24px]">
+              <div class="flex items-center justify-between border-b border-[#F1F5F9] pb-[16px]">
+                <h2 class="text-[16px] font-extrabold text-[#0F172A]">4. Applying For (Subsidy Calculation)</h2>
+                <span class="px-[8px] py-[4px] rounded-[4px] bg-[#F1F5F9] text-[#475569] text-[10px] font-bold uppercase">Shipping Cap: Max HK$1,000</span>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-[16px]">
+                <div>
+                  <label for="f-currency" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Currency <span class="text-[#9A3B1E]">*</span></label>
+                  <select id="f-currency" class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] bg-[#FFFFFF] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]">
+                    <option value="HKD" selected>HKD (1.00)</option>
+                    <option value="USD">USD (7.80)</option>
+                    <option value="EUR">EUR (8.45)</option>
+                    <option value="GBP">GBP (9.90)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="f-entry-fee" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Entrance Fee (Original Amount) <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-entry-fee" type="number" min="0" step="1" value="2500" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div>
+                  <span class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Converted Entrance Fee (HKD)</span>
+                  <output id="f-entry-hkd" for="f-currency f-entry-fee" class="block px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] bg-[#FAF8F5] text-[12px] font-bold text-[#9A3B1E] tabular-nums">HK$ 2,500</output>
+                </div>
+              </div>
+
+              <div class="pt-[16px] border-t border-[#F1F5F9] space-y-[16px]">
+                <label for="f-shipping-check" class="flex items-center gap-[8px] text-[12px] font-medium text-[#334155] cursor-pointer">
+                  <input id="f-shipping-check" type="checkbox" checked class="w-[16px] h-[16px] rounded-[4px] accent-[#9A3B1E] focus-visible:ring-2 focus-visible:ring-[#9A3B1E]" />
+                  <span>Request physical prototype / material shipping reimbursement (Max HK$1,000)</span>
+                </label>
+
+                <div class="max-w-[384px]">
+                  <label for="f-shipping-amount" class="block text-[12px] font-semibold text-[#334155] mb-[8px]">Prototype Shipping Amount (HK$) <span class="text-[#9A3B1E]">*</span></label>
+                  <input id="f-shipping-amount" type="number" min="0" step="1" value="700" aria-describedby="shipping-error-msg" class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                  <p id="shipping-error-msg" role="alert" aria-live="polite" class="hidden mt-[8px] text-[12px] font-semibold text-[#DC2626]">
+                    &#9888; Error: Shipping amount cannot exceed HK$1,000. Please enter HK$1,000 or less to submit.
+                  </p>
+                </div>
+              </div>
+
+              <div class="rounded-[12px] bg-[#FDF4F0] border border-[#F3D5C8] p-[16px] flex flex-col sm:flex-row sm:items-center justify-between gap-[8px]">
+                <div>
+                  <p class="text-[10px] font-bold uppercase text-[#525E70]">Total Projected Claim Amount</p>
+                  <p id="f-total-claim" class="text-[20px] font-extrabold text-[#0F172A] tabular-nums">HK$ 3,200</p>
+                </div>
+                <div class="text-left sm:text-right text-[12px]">
+                  <span id="f-calc-status" class="px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] font-bold text-[10px]">Within HK$1,000 Shipping Cap</span>
+                  <p id="f-post-balance" class="text-[11px] text-[#475569] mt-[4px]">Post-claim balance: HK$ 11,000</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+              <label for="f-decl-1" class="flex items-start gap-[8px] text-[12px] text-[#334155] cursor-pointer">
+                <input id="f-decl-1" type="checkbox" checked required class="mt-[4px] w-[16px] h-[16px] rounded-[4px] accent-[#9A3B1E] focus-visible:ring-2 focus-visible:ring-[#9A3B1E]" />
+                <span>I declare that this entry receives no duplicate funding from other SD programmes, PolyU units, or external parties, and PolyU School of Design affiliation is stated in the registration.</span>
+              </label>
+              <div id="form-submit-error" role="alert" aria-live="polite" class="hidden rounded-[12px] bg-[#FEF2F2] border border-[#FCA5A5] p-[16px] text-[12px] font-semibold text-[#B91C1C]"></div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+              <button type="button" data-go="screen-2" class="text-[12px] font-semibold text-[#475569] hover:text-[#0F172A] rounded-[4px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">&larr; Cancel and Return to Dashboard</button>
+              <div class="flex items-center gap-[16px]">
+                <button type="button" data-toast="Saved to Drafts." class="px-[16px] py-[8px] rounded-[12px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Save Draft</button>
+                <button type="submit" class="px-[24px] py-[8px] rounded-[12px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-bold shadow-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Submit Application &rarr;</button>
+              </div>
+            </div>
+          </form>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 6: 3C Application Success (Status: Approved)             -->
+        <!-- =============================================================== -->
+        <section id="screen-6" aria-label="Application Confirmation" class="hidden space-y-[24px]">
+          <div class="text-[12px] text-[#525E70]">Applications &rsaquo; New Submission &rsaquo; <span class="text-[#1E293B] font-semibold">Confirmation</span></div>
+
+          <div class="rounded-[16px] bg-gradient-to-br from-[#FFFFFF] via-[#FAFDFB] to-[#ECFDF5] border border-[#A7F3D0] p-[32px] shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-[24px]">
+            <div class="flex items-start gap-[16px]">
+              <div class="w-[48px] h-[48px] rounded-[16px] bg-[#059669] text-[#FFFFFF] flex items-center justify-center text-[20px] font-bold shrink-0 shadow-sm" aria-hidden="true">&#10003;</div>
+              <div>
+                <div class="flex flex-wrap items-center gap-[8px] mb-[8px]">
+                  <span class="px-[16px] py-[4px] rounded-full bg-[#059669] text-[#FFFFFF] text-[11px] font-bold uppercase tracking-wider">Approved</span>
+                  <span class="text-[11px] font-semibold text-[#065F46]">NetID SSO Signature Verified</span>
+                </div>
+                <h1 class="text-[28px] font-extrabold text-[#0F172A] tracking-tight">Application Submitted Successfully!</h1>
+                <p class="text-[12px] text-[#475569] mt-[4px]">Application Status: <strong class="text-[#047857]">Approved</strong>. Registered with School of Design Grants Registry.</p>
+              </div>
+            </div>
+            <div class="rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] px-[24px] py-[16px] shrink-0 text-left md:text-right shadow-sm">
+              <p class="text-[10px] font-bold uppercase text-[#525E70]">Official Application Ref</p>
+              <p id="s6-ref" class="text-[16px] font-extrabold text-[#9A3B1E] mt-[4px]">#SD-2026-SUB-8942</p>
+              <p class="text-[12px] font-bold text-[#047857] mt-[4px]">Status: Approved</p>
+              <p id="s6-timestamp" class="text-[10px] text-[#525E70] mt-[4px]">Lodged: 18 Nov 2026</p>
+            </div>
+          </div>
+
+          <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+            <h2 class="text-[16px] font-extrabold text-[#0F172A]">Application Dossier Summary</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-[16px] text-[12px]">
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]">
+                <p class="text-[10px] font-bold uppercase text-[#525E70]">Competition / Award</p>
+                <p id="s6-comp" class="text-[14px] font-bold text-[#0F172A] mt-[4px]">Red Dot Award: Design Concept 2026</p>
+              </div>
+              <div class="rounded-[12px] bg-[#FDF4F0] border border-[#F3D5C8] p-[16px]">
+                <p class="text-[10px] font-bold uppercase text-[#525E70]">Approved Claim Total</p>
+                <p id="s6-amount" class="text-[20px] font-extrabold text-[#9A3B1E] mt-[4px] tabular-nums">HK$ 3,200</p>
+                <p id="s6-breakdown" class="text-[11px] text-[#475569]">Entry Fee (HK$ 2,500) + Shipping (HK$ 700)</p>
+              </div>
+              <div class="md:col-span-2 rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]">
+                <p class="text-[10px] font-bold uppercase text-[#525E70]">Project Title</p>
+                <p id="s6-proj" class="text-[14px] font-bold text-[#0F172A] mt-[4px]">"Aura: Generative Tactile Wayfinding System for Neurodivergent Commuters"</p>
+              </div>
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]">
+                <p class="text-[10px] font-bold uppercase text-[#525E70]">Academic Endorser</p>
+                <p id="s6-tutor" class="font-bold text-[#0F172A] mt-[4px]">Dr. Sarah Wong</p>
+              </div>
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]">
+                <p class="text-[10px] font-bold uppercase text-[#525E70]">Applicant</p>
+                <p id="s6-applicant" class="font-bold text-[#0F172A] mt-[4px]">Chloe Cheung (22084931D)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-[8px]">
+            <button type="button" data-go="screen-3" class="w-full py-[16px] px-[16px] rounded-[12px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] font-bold text-[12px] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Track in My Applications</button>
+            <button type="button" data-go="screen-2" class="w-full py-[16px] px-[16px] rounded-[12px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[#1E293B] font-bold text-[12px] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">&larr; Return to Dashboard</button>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 7: 4 Scheme Guideline                                    -->
+        <!-- =============================================================== -->
+        <section id="screen-7" aria-label="Scheme Guidelines" class="hidden space-y-[24px]">
+          <div class="flex flex-wrap items-center justify-between gap-[8px] text-[12px] text-[#525E70]">
+            <span>Period: September 2025 – August 2026 &bull; Ref: SD-COMP-SUB-25/26</span>
+            <span>Last update: 11 August 2025</span>
+          </div>
+          <h1 class="text-[30px] font-extrabold text-[#0F172A] tracking-tight">Competition &amp; Award Subsidy Scheme Guidelines</h1>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-[24px] items-start">
+            <div class="lg:col-span-8 space-y-[24px]">
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[8px]">
+                <h2 class="text-[16px] font-extrabold text-[#0F172A]">I. Coverage</h2>
+                <p class="text-[12px] text-[#475569]">1. A <strong>full subsidy for the entrance fee</strong> per entry on a reimbursement basis.</p>
+                <p class="text-[12px] text-[#475569]">2. A <strong>maximum of HK$1,000 allowance</strong> on shipping of prototype or other materials on a reimbursement basis.</p>
+              </div>
+
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+                <h2 class="text-[16px] font-extrabold text-[#0F172A]">II. Eligibility &amp; Quota</h2>
+                <div class="overflow-x-auto rounded-[12px] border border-[#EAE6DF]">
+                  <table class="w-full text-left text-[12px]">
+                    <thead class="bg-[#FAF8F5] text-[10px] font-bold uppercase text-[#525E70] border-b border-[#EAE6DF]">
+                      <tr><th class="px-[16px] py-[8px]">Cat</th><th class="px-[16px] py-[8px]">Programme / Specialism</th></tr>
+                    </thead>
+                    <tbody class="divide-y divide-[#F1F5F9]">
+                      <tr><td class="px-[16px] py-[8px] font-bold">a</td><td class="px-[16px] py-[8px]">BA(Hons) Scheme in Design <strong>Year 1</strong></td></tr>
+                      <tr><td class="px-[16px] py-[8px] font-bold">b</td><td class="px-[16px] py-[8px]"><strong>Clusters:</strong> Communication Design / Environment Design / Product Experience Design / Service Design</td></tr>
+                      <tr><td class="px-[16px] py-[8px] font-bold">c</td><td class="px-[16px] py-[8px]"><strong>Specialisms in BA (Hons):</strong> Advertising, Information, Media, Environmental, Interior, Interaction, Product, Service, Social Design</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+                <p class="text-[12px] text-[#475569]"><strong>Applicant Criteria:</strong> Current students or recent graduates (graduated within 1 year, Class of 2025, submitting school projects to recognised competitions). In-bound exchange students are not eligible.</p>
+                <p class="text-[12px] text-[#475569]"><strong>Affiliation &amp; Exclusions:</strong> Affiliation with PolyU School of Design must be stated in registration. No duplicate funding; printing, production, publishing, credit card charges, and bank fees are excluded.</p>
+              </div>
+
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[8px]">
+                <h2 class="text-[16px] font-extrabold text-[#0F172A]">III. Application Procedure &amp; Reference Competitions</h2>
+                <ol class="list-decimal list-inside text-[12px] text-[#475569] space-y-[8px]">
+                  <li><strong>Submission:</strong> Obtain endorsement from Programme, Cluster, Specialism, or Subject Leader (interdisciplinary), submit to <strong>sdmktg@polyu.edu.hk</strong> (1 representative per group).</li>
+                  <li><strong>Verification:</strong> SD Marketing verifies and notifies applicant and endorser.</li>
+                  <li><strong>Reimbursement:</strong> Submit payment receipt(s) and bank account info upon approval.</li>
+                  <li><strong>Payment Arrangement:</strong> SD Marketing processes reimbursement.</li>
+                  <li><strong>Result Notification:</strong> Inform SD Marketing within <strong>one month</strong> of official announcement.</li>
+                </ol>
+                <div class="pt-[8px] text-[11px] text-[#525E70]">
+                  <strong>Reference List Highlights:</strong> A&amp;D Trophy, A'Design, AFI, AIGA, Architecture MasterPrize, Cannes, CLIO (Student), D&amp;AD New Blood, DFA, Good Design, HKICT, IDEA, iF Student Design Award (Jury Fee covered), James Dyson Award, Red Dot, RSA Student, Student Academy Awards, Sundance, The One Show Young Ones, Young Guns.
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 space-y-[16px]">
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[8px] text-[12px]">
+                <h3 class="text-[14px] font-extrabold text-[#0F172A]">SD Marketing Team</h3>
+                <p class="font-bold text-[#9A3B1E]">sdmktg@polyu.edu.hk</p>
+                <p class="text-[#475569]">Tel: 2766 4925 &bull; V810, JCIT</p>
+              </div>
+              <div class="rounded-[16px] bg-[#9A3B1E] text-[#FFFFFF] p-[24px] shadow-sm space-y-[16px]">
+                <h3 class="text-[18px] font-extrabold">Ready to Submit?</h3>
+                <button type="button" data-go="screen-4" class="w-full py-[8px] px-[16px] rounded-[12px] bg-[#FFFFFF] text-[#9A3B1E] font-bold text-[12px] hover:bg-[#FFF1F2] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]">Start New Subsidy Claim &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 8: 5 FAQ Support (Based on Competition Info PDF)         -->
+        <!-- =============================================================== -->
+        <section id="screen-8" aria-label="Support and FAQ" class="hidden space-y-[24px]">
+          <div>
+            <p class="text-[10px] font-bold uppercase tracking-wider text-[#9A3B1E]">Knowledge Hub &amp; Resolutions</p>
+            <h1 class="text-[28px] font-extrabold text-[#0F172A] tracking-tight">Support &amp; FAQ — Competition / Award Subsidy Scheme</h1>
+            <p class="text-[12px] text-[#475569] mt-[4px]">Click any question below to view the policy answer from the Competition/Award Subsidy Scheme PDF.</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-[24px] items-start">
+            <div class="lg:col-span-8 space-y-[16px]">
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[16px] shadow-sm space-y-[16px]">
+                <div>
+                  <label for="faq-search" class="sr-only">Search frequently asked questions</label>
+                  <input id="faq-search" type="text" placeholder="Search questions (e.g., quota, Class of 2025, HK$1,000, one month)..." class="w-full px-[16px] py-[8px] rounded-[12px] border border-[#CBD5E1] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                </div>
+                <div class="flex flex-wrap gap-[8px]">
+                  <button type="button" data-faq-cat="all" class="faq-cat-btn px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold bg-[#9A3B1E] text-[#FFFFFF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">All FAQs (9)</button>
+                  <button type="button" data-faq-cat="eligibility" class="faq-cat-btn px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold bg-[#FAF8F5] text-[#475569] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Eligibility &amp; Quota (3)</button>
+                  <button type="button" data-faq-cat="endorsement" class="faq-cat-btn px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold bg-[#FAF8F5] text-[#475569] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Faculty Endorsement (2)</button>
+                  <button type="button" data-faq-cat="expenses" class="faq-cat-btn px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold bg-[#FAF8F5] text-[#475569] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Expenses &amp; Shipping (2)</button>
+                  <button type="button" data-faq-cat="payout" class="faq-cat-btn px-[16px] py-[8px] rounded-[8px] text-[12px] font-semibold bg-[#FAF8F5] text-[#475569] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Disbursement &amp; Timeline (2)</button>
+                </div>
+              </div>
+
+              <div class="space-y-[8px]">
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="eligibility">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>Can I apply for multiple international competitions in the same academic year?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    Yes. Each eligible undergraduate programme/specialism category is entitled to an annual quota (leaders may contact SD Marketing for a quota balance report). Provided quota is available and each entry is endorsed, each approved entry receives a full entrance fee subsidy and up to HK$1,000 shipping allowance.
+                  </div>
+                </div>
+
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="eligibility">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>Are recent graduates (Class of 2025) still eligible to claim subsidies?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    Yes. Recent graduates are defined as those who graduated within one year of the application date (Class of 2025) from an eligible programme/specialism, and are only eligible if submitting their school projects to recognised competitions. In-bound exchange students are not eligible.
+                  </div>
+                </div>
+
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="eligibility">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>Can interdisciplinary or group project fees be claimed by more than one student?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    No. For group submissions, only one student representative who has paid the relevant fee(s) is required to complete the form and provide all valid information. For interdisciplinary work, Subject Leaders are eligible endorsers.
+                  </div>
+                </div>
+
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="endorsement">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>Who qualifies as an eligible Academic Endorser for my discipline?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    You must obtain endorsement from your Programme Leader, Cluster Leader, Specialism Leader, or a designated delegate before submitting. Subject Leaders are eligible endorsers for entries resulting from interdisciplinary work.
+                  </div>
+                </div>
+
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="endorsement">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>What if my designated Programme Leader is on academic leave or sabbatical?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    You may obtain endorsement from a designated delegate appointed by the Programme Leader, or from your Cluster/Specialism/Subject Leader. Contact SD Marketing at sdmktg@polyu.edu.hk or 2766 4925 for assistance.
+                  </div>
+                </div>
+
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="expenses">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>What proof is required for physical prototype shipping (allowance up to HK$1,000)?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    The scheme provides up to HK$1,000 allowance on shipping of prototypes or other materials on a reimbursement basis. Upon approval, submit a copy of the shipping payment receipt(s) and your bank account information. Printing, production, and publishing costs are excluded.
+                  </div>
+                </div>
+
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="expenses">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>Are credit card surcharges or bank fees covered on foreign currency entrance fees?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    No. Per Section II.6 (Exclusions), credit card charges or other bank fees are not covered under this scheme. Only the official entrance fee (full subsidy) and shipping (up to HK$1,000) are reimbursed.
+                  </div>
+                </div>
+
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="payout">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>How does reimbursement work once faculty endorsement is granted?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    SD Marketing verifies the endorsed application and notifies both applicant and endorser. Upon approval, you submit payment receipt(s) and bank account details, and SD Marketing arranges the reimbursement payment.
+                  </div>
+                </div>
+
+                <div class="faq-item rounded-[12px] bg-[#FFFFFF] border border-[#EAE6DF] overflow-hidden" data-cat="payout">
+                  <button type="button" aria-expanded="false" class="faq-toggle w-full px-[24px] py-[16px] text-left flex items-center justify-between text-[12px] font-bold text-[#0F172A] hover:bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#9A3B1E]">
+                    <span>What is the mandatory post-result reporting requirement?</span>
+                    <span class="faq-chevron text-[#525E70]" aria-hidden="true">&#9662;</span>
+                  </button>
+                  <div class="faq-answer hidden px-[24px] pb-[16px] pt-[8px] text-[12px] text-[#475569] border-t border-[#F1F5F9] bg-[#FAF8F5]">
+                    Applicants are required to inform the SD Marketing Team (sdmktg@polyu.edu.hk) of the competition/award result within one month of its official announcement.
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-4 space-y-[16px]">
+              <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[8px] text-[12px]">
+                <h3 class="text-[14px] font-extrabold text-[#0F172A]">SD General Office</h3>
+                <p class="text-[#525E70]">Room V810, 8/F, Jockey Club Innovation Tower</p>
+                <p class="font-bold text-[#9A3B1E]">sdmktg@polyu.edu.hk</p>
+                <p class="text-[#334155]">+852 2766 4925 &bull; Mon–Fri 09:00–17:30</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SCREEN 9: 6 Academic Profile (With Show/Hide & Modify Bank No.) -->
+        <!-- =============================================================== -->
+        <section id="screen-9" aria-label="Student Academic Profile" class="hidden space-y-[24px]">
+          <div class="flex flex-wrap items-center justify-between gap-[16px]">
+            <h1 class="text-[28px] font-extrabold text-[#0F172A] tracking-tight">Student Academic Profile &amp; Verification Dossier</h1>
+            <span class="px-[16px] py-[4px] rounded-full bg-[#ECFDF5] border border-[#A7F3D0] text-[#047857] text-[10px] font-bold uppercase">AY 2026 / 2027 &bull; Active Undergrad Enrolment</span>
+          </div>
+
+          <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-[16px]">
+            <div class="flex items-center gap-[16px]">
+              <div class="w-[64px] h-[64px] rounded-[16px] bg-[#FDF4F0] border-2 border-[#9A3B1E] text-[#9A3B1E] text-[20px] font-extrabold flex items-center justify-center" aria-hidden="true">CC</div>
+              <div>
+                <h2 class="text-[20px] font-extrabold text-[#0F172A]">Chloe Cheung (張嘉欣)</h2>
+                <p class="text-[12px] text-[#475569] mt-[4px]">Student ID: <strong id="profile-student-id">22084931D</strong> &bull; School of Design (SD)</p>
+                <p class="text-[12px] text-[#475569]">Programme: <strong>BA (Hons) Scheme in Design (Advertising &amp; Information Design Specialism, Year 3)</strong></p>
+              </div>
+            </div>
+            <div class="px-[16px] py-[8px] rounded-[12px] bg-[#1A2233] text-[#FFFFFF] text-[12px] font-bold">&#10003; Fully Eligible: International Tier 1 &amp; Tier 2</div>
+          </div>
+
+          <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px]">
+            <div class="flex flex-wrap items-center justify-between gap-[16px]">
+              <div><h3 class="text-[16px] font-extrabold text-[#0F172A]">Annual Subsidy Quota Allocation</h3><p class="text-[12px] text-[#525E70]">AY 2026/27 budget status &amp; claim reserves</p></div>
+              <div class="text-right"><span class="text-[20px] font-extrabold text-[#0F172A] tabular-nums">HK$ 14,200</span> <span class="text-[12px] text-[#525E70]">/ HK$ 20,000 Cap</span></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-[16px] text-[12px]">
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] px-[16px] py-[16px] flex justify-between"><span>Claimed &amp; Disbursed</span><strong>HK$ 2,600</strong></div>
+              <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] px-[16px] py-[16px] flex justify-between"><span>Pending Review</span><strong>HK$ 3,200</strong></div>
+              <div class="rounded-[12px] bg-[#ECFDF5] border border-[#A7F3D0] px-[16px] py-[16px] flex justify-between text-[#065F46]"><span>Available Allowance</span><strong>HK$ 14,200</strong></div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-[24px]">
+            <!-- Verified Autopay Bank Account Card (Show/Hide + Modify) -->
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px] text-[12px]">
+              <div class="flex items-center justify-between gap-[8px]">
+                <div>
+                  <h3 class="text-[16px] font-extrabold text-[#0F172A]">Verified Autopay Bank Account</h3>
+                  <p class="text-[11px] text-[#525E70]">Mandated student bank account for scheme reimbursements</p>
+                </div>
+                <button id="btn-edit-bank" type="button" aria-expanded="false" aria-controls="bank-edit-form" class="px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[12px] font-semibold text-[#334155] flex items-center gap-[8px] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">
+                  <svg class="w-[14px] h-[14px] text-[#525E70]" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
+                  <span>Modify</span>
+                </button>
+              </div>
+
+              <!-- Display View -->
+              <div id="bank-display-box" class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px] flex flex-col sm:flex-row sm:items-center justify-between gap-[16px]">
+                <div class="space-y-[8px]">
+                  <div class="flex items-center gap-[8px]">
+                    <strong id="bank-display-name" class="text-[14px] text-[#0F172A]">HSBC Hong Kong</strong>
+                    <span class="px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] text-[10px] font-bold">Autopay Validated</span>
+                  </div>
+                  <div class="flex items-center gap-[8px]">
+                    <p id="bank-display-number" class="font-mono text-[#334155] text-[12px] tracking-wide">&bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; 4812</p>
+                    <button id="btn-toggle-bank-vis" type="button" aria-pressed="false" aria-label="Show full bank account number" class="inline-flex items-center gap-[4px] px-[8px] py-[4px] rounded-[6px] bg-[#FFFFFF] border border-[#CBD5E1] hover:border-[#9A3B1E] text-[11px] font-semibold text-[#9A3B1E] transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">
+                      <svg id="bank-eye-icon" class="w-[14px] h-[14px]" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                      <span id="bank-vis-label">Show</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="sm:text-right">
+                  <p class="text-[10px] font-bold uppercase text-[#525E70]">Beneficiary</p>
+                  <strong id="bank-display-beneficiary" class="text-[#0F172A]">CHEUNG CHLOE (張嘉欣)</strong>
+                  <p class="text-[#047857]">&#10003; Finance Office Cleared</p>
+                </div>
+              </div>
+
+              <!-- Inline Edit Form -->
+              <form id="bank-edit-form" class="hidden rounded-[12px] bg-[#FDF8F5] border border-[#F3D5C8] p-[16px] space-y-[16px]" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-[16px]">
+                  <div>
+                    <label for="edit-bank-name" class="block text-[11px] font-semibold text-[#334155] mb-[4px]">Bank Name <span class="text-[#9A3B1E]">*</span></label>
+                    <select id="edit-bank-name" class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] bg-[#FFFFFF] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]">
+                      <option value="HSBC Hong Kong">HSBC Hong Kong</option>
+                      <option value="Hang Seng Bank">Hang Seng Bank</option>
+                      <option value="Bank of China (Hong Kong)">Bank of China (Hong Kong)</option>
+                      <option value="Standard Chartered HK">Standard Chartered HK</option>
+                      <option value="Citibank Hong Kong">Citibank Hong Kong</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="edit-bank-number" class="block text-[11px] font-semibold text-[#334155] mb-[4px]">Account Number <span class="text-[#9A3B1E]">*</span></label>
+                    <input id="edit-bank-number" type="text" required placeholder="e.g. 8124 5590 3102 4812" class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] bg-[#FFFFFF] font-mono text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="edit-bank-beneficiary" class="block text-[11px] font-semibold text-[#334155] mb-[4px]">Registered Beneficiary Name <span class="text-[#9A3B1E]">*</span></label>
+                    <input id="edit-bank-beneficiary" type="text" required class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] bg-[#FFFFFF] text-[12px] focus:outline-none focus:ring-2 focus:ring-[#9A3B1E] focus:border-[#9A3B1E]" />
+                  </div>
+                </div>
+                <p id="bank-edit-error" role="alert" aria-live="polite" class="hidden text-[12px] font-semibold text-[#DC2626]"></p>
+                <div class="flex items-center justify-end gap-[8px] pt-[4px]">
+                  <button type="button" id="btn-cancel-bank-edit" class="px-[16px] py-[8px] rounded-[8px] bg-[#FFFFFF] border border-[#CBD5E1] hover:bg-[#F8FAFC] text-[12px] font-semibold text-[#475569] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Cancel</button>
+                  <button type="submit" class="px-[16px] py-[8px] rounded-[8px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-bold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Save Changes</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm space-y-[16px] text-[12px]">
+              <h3 class="text-[16px] font-extrabold text-[#0F172A]">Academic Endorsers</h3>
+              <div class="grid grid-cols-2 gap-[16px]">
+                <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><strong>Dr. Sarah Wong</strong><p class="text-[11px] text-[#525E70]">Communication Design</p></div>
+                <div class="rounded-[12px] bg-[#FAF8F5] border border-[#EAE6DF] p-[16px]"><strong>Prof. Keith Tam</strong><p class="text-[11px] text-[#525E70]">Information Design</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- BONUS: Draft Applications                                       -->
+        <!-- =============================================================== -->
+        <section id="screen-drafts" aria-label="Draft Applications" class="hidden space-y-[24px]">
+          <h1 class="text-[24px] font-extrabold text-[#0F172A]">Draft Applications (2 Active)</h1>
+          <div class="space-y-[16px]">
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm flex flex-col sm:flex-row justify-between gap-[16px]">
+              <div>
+                <p class="text-[11px] font-bold text-[#9A3B1E]">#DRAFT-2026-SUB-02b &bull; RED DOT AWARD 2026</p>
+                <h2 class="text-[16px] font-extrabold text-[#0F172A] mt-[4px]">Aura: Generative Tactile Wayfinding System</h2>
+              </div>
+              <button type="button" data-draft-comp="Red Dot Award: Design Concept 2026" data-draft-proj="Aura: Generative Tactile Wayfinding System for Neurodivergent Commuters" data-draft-fee="2500" data-draft-ship="700" class="resume-draft-btn px-[16px] py-[8px] rounded-[8px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-bold shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Resume Claim &rarr;</button>
+            </div>
+            <div class="rounded-[16px] bg-[#FFFFFF] border border-[#EAE6DF] p-[24px] shadow-sm flex flex-col sm:flex-row justify-between gap-[16px]">
+              <div>
+                <p class="text-[11px] font-bold text-[#525E70]">#DRAFT-2026-SUB-04a &bull; CORE77 DESIGN AWARDS 2026</p>
+                <h2 class="text-[16px] font-extrabold text-[#0F172A] mt-[4px]">EcoKnit: Bio-degradable Acoustic Panels</h2>
+              </div>
+              <button type="button" data-draft-comp="Core77 Design Awards 2026" data-draft-proj="EcoKnit: Bio-degradable Acoustic Panels for Shared Studio Spaces" data-draft-fee="1450" data-draft-ship="0" class="resume-draft-btn px-[16px] py-[8px] rounded-[8px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-bold shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Resume Claim &rarr;</button>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <footer class="bg-[#FFFFFF] border-t border-[#EAE6DF] px-[24px] lg:px-[32px] py-[16px] mt-[32px] text-[11px] text-[#525E70] flex flex-wrap justify-between gap-[8px]">
+        <span>School of Design &bull; The Hong Kong Polytechnic University &bull; Jockey Club Innovation Tower</span>
+        <span>Helpdesk: sdmktg@polyu.edu.hk &bull; 2766 4925</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Receipt Upload Modal -->
+  <div id="receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receipt-modal-title" class="hidden fixed inset-0 z-50 bg-[#0F172A]/50 flex items-center justify-center p-[16px]">
+    <div class="bg-[#FFFFFF] rounded-[16px] border border-[#EAE6DF] max-w-[448px] w-full p-[24px] space-y-[16px] shadow-xl">
+      <div class="flex items-center justify-between">
+        <h3 id="receipt-modal-title" class="text-[16px] font-extrabold text-[#0F172A]">Upload Receipts &amp; Bank Details</h3>
+        <button type="button" id="btn-close-receipt-x" aria-label="Close modal" class="text-[#525E70] hover:text-[#0F172A] font-bold text-[18px] px-[8px] rounded-[4px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">&times;</button>
+      </div>
+      <p class="text-[12px] text-[#475569]">Claim Reference: <strong id="modal-claim-id" class="text-[#9A3B1E]">#CS-2026-089</strong></p>
+      <div class="space-y-[16px] text-[12px]">
+        <div>
+          <label for="modal-receipt-file" class="block font-semibold text-[#334155] mb-[4px]">Official Receipt (PDF/JPG)</label>
+          <input id="modal-receipt-file" type="file" class="w-full text-[12px] border border-[#CBD5E1] rounded-[8px] p-[8px] bg-[#FAF8F5] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]" />
+        </div>
+        <div>
+          <label for="modal-bank-input" class="block font-semibold text-[#334155] mb-[4px]">Autopay Bank Account</label>
+          <input id="modal-bank-input" type="text" readonly value="HSBC Hong Kong •••• 4812 (Verified)" class="w-full px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] bg-[#F8FAFC] text-[#334155] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]" />
+        </div>
+      </div>
+      <div class="flex justify-end gap-[8px]">
+        <button type="button" id="btn-cancel-receipt" class="px-[16px] py-[8px] rounded-[8px] border border-[#CBD5E1] text-[12px] font-semibold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E]">Cancel</button>
+        <button type="button" id="btn-submit-receipt" class="px-[16px] py-[8px] rounded-[8px] bg-[#9A3B1E] hover:bg-[#7F2F17] text-[#FFFFFF] text-[12px] font-bold focus:outline-none focus-visible:ring-2 focus-visible:ring-[#9A3B1E] focus-visible:ring-offset-2">Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-[24px] right-[24px] z-50 bg-[#1A2233] text-[#FFFFFF] text-[12px] font-medium px-[16px] py-[16px] rounded-[12px] shadow-lg"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const ALL_SCREENS = [
+        'screen-1', 'screen-2', 'screen-3', 'screen-4',
+        'screen-5', 'screen-6', 'screen-7', 'screen-8',
+        'screen-9', 'screen-drafts'
+      ];
+      const CURRENCY_RATES = { HKD: 1.0, USD: 7.8, EUR: 8.45, GBP: 9.9 };
+
+      const bankProfile = {
+        name: 'HSBC Hong Kong',
+        number: '8124 5590 3102 4812',
+        beneficiary: 'CHEUNG CHLOE (張嘉欣)',
+        visible: false
+      };
+
+      const OVERVIEW_DATA = {
+        '#CS-2026-094': {
+          stagePill: 'Stage 3 • Pending Faculty Merit Endorsement',
+          portalStatus: 'Under Merit Review',
+          badge: 'Stage 3 Review',
+          ref: 'Ref: CS-2026-094 • Submitted 18 Oct 2026, 14:32 HKT',
+          amountPill: 'HK$ 2,600 Pending',
+          title: 'D&AD New Blood Awards 2026 Submission Review',
+          category: 'Category: Communication & Advertising Design (Tier 1 International)',
+          desc: 'Currently under academic merit review by Dr. Sarah Wong.',
+          endorser: 'Dr. Sarah Wong',
+          course: 'SD3100 Communication Studio'
+        },
+        '#CS-2026-089': {
+          stagePill: 'Stage 4 • Action Required (Upload Receipts)',
+          portalStatus: 'Awaiting Payment Receipts',
+          badge: 'Stage 4 Queue',
+          ref: 'Ref: CS-2026-089 • Submitted 08 Oct 2026, 11:05 HKT',
+          amountPill: 'HK$ 3,200 (Fee + Shipping)',
+          title: 'Red Dot Award: Design Concept 2026 Submission Review',
+          category: 'Category: Interaction & Mobility Systems (Tier 1 International)',
+          desc: 'Endorsed by Prof. Keith Tam. Upload official receipts to trigger autopay.',
+          endorser: 'Prof. Keith Tam',
+          course: 'SD3312 Interactive Systems'
+        },
+        '#CS-2026-072': {
+          stagePill: 'Stage 4 • Disbursed & Completed',
+          portalStatus: 'Disbursed via Autopay',
+          badge: 'Disbursed',
+          ref: 'Ref: CS-2026-072 • Submitted 14 Sep 2026, 09:20 HKT',
+          amountPill: 'HK$ 1,800 Settled & Disbursed',
+          title: 'HKDA Global Design Awards 2026 Submission Review',
+          category: 'Category: Environmental & Spatial Design (Tier 1 Approved Regional Award)',
+          desc: 'All assessment milestones, faculty endorsement, and autopay disbursement (HK$ 1,800) completed.',
+          endorser: 'Dr. Michael K. Tam',
+          course: 'SD2204 Spatial Exploration'
+        }
+      };
+
+      let currentFaqCat = 'all';
+
+      function showScreen(targetId) {
+        const appShell = document.getElementById('app-shell');
+        ALL_SCREENS.forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.classList.add('hidden');
+        });
+
+        if (targetId === 'screen-1') {
+          appShell.classList.add('hidden');
+          document.getElementById('screen-1').classList.remove('hidden');
+        } else {
+          document.getElementById('screen-1').classList.add('hidden');
+          appShell.classList.remove('hidden');
+          const targetEl = document.getElementById(targetId);
+          if (targetEl) targetEl.classList.remove('hidden');
+          updateSidebarActiveState(targetId);
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function updateSidebarActiveState(screenId) {
+        document.querySelectorAll('.nav-item, .nav-subitem').forEach(btn => {
+          btn.classList.remove('bg-[#9A3B1E]', 'text-[#FFFFFF]', 'font-semibold');
+          btn.classList.add('text-[#CBD5E1]', 'hover:bg-[#253047]');
+          btn.removeAttribute('aria-current');
+        });
+        document.querySelectorAll('[data-nav]').forEach(btn => {
+          const navList = btn.getAttribute('data-nav').split(',');
+          if (navList.includes(screenId)) {
+            btn.classList.remove('text-[#CBD5E1]', 'hover:bg-[#253047]');
+            btn.classList.add('bg-[#9A3B1E]', 'text-[#FFFFFF]', 'font-semibold');
+            btn.setAttribute('aria-current', 'page');
+          }
+        });
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.classList.remove('hidden');
+        clearTimeout(window._toastTimer);
+        window._toastTimer = setTimeout(() => t.classList.add('hidden'), 3000);
+      }
+
+      // Navigation triggers via data-go
+      document.querySelectorAll('[data-go]').forEach(el => {
+        el.addEventListener('click', () => {
+          const target = el.getAttribute('data-go');
+          if (target) showScreen(target);
+        });
+      });
+
+      // Toast triggers via data-toast
+      document.querySelectorAll('[data-toast]').forEach(el => {
+        el.addEventListener('click', () => showToast(el.getAttribute('data-toast')));
+      });
+
+      // Screen 1: Login & Language/Password Micro-interactions
+      document.getElementById('btn-lang-zh').addEventListener('click', () => showToast('Traditional Chinese (繁體) preview mode active.'));
+      document.getElementById('btn-forgot-pw').addEventListener('click', () => showToast('PolyU ITS Password Reset service opened.'));
+      document.getElementById('btn-toggle-login-pw').addEventListener('click', (e) => {
+        const pw = document.getElementById('login-password');
+        const showing = pw.type === 'password';
+        pw.type = showing ? 'text' : 'password';
+        e.currentTarget.textContent = showing ? 'Hide' : 'Show';
+        e.currentTarget.setAttribute('aria-pressed', String(showing));
+      });
+
+      document.getElementById('login-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const netid = document.getElementById('login-netid').value.trim();
+        const pw = document.getElementById('login-password').value.trim();
+        const aup = document.getElementById('login-aup').checked;
+        const errBox = document.getElementById('login-error');
+
+        if (!netid || !pw || !aup) {
+          errBox.textContent = 'Please enter your PolyU NetID, NetPassword, and accept the Acceptable Use Policy.';
+          errBox.classList.remove('hidden');
+          return;
+        }
+        errBox.classList.add('hidden');
+        document.getElementById('sidebar-netid').textContent = `NetID: ${netid} • Yr 3`;
+        document.getElementById('profile-student-id').textContent = netid;
+        document.getElementById('f-studentid').value = netid;
+        showScreen('screen-2');
+      });
+
+      // Top Global Search shortcut
+      document.getElementById('global-search-input').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') showScreen('screen-8');
+      });
+
+      // Screen 2: Dashboard Claim Filters
+      document.querySelectorAll('.dash-filter').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const cat = btn.getAttribute('data-dash-filter');
+          document.querySelectorAll('.dash-filter').forEach(b => {
+            b.classList.remove('bg-[#1A2233]', 'text-[#FFFFFF]');
+            b.classList.add('text-[#475569]');
+          });
+          btn.classList.add('bg-[#1A2233]', 'text-[#FFFFFF]');
+          btn.classList.remove('text-[#475569]');
+
+          document.querySelectorAll('#dashboard-claims-list > div').forEach(card => {
+            const c = card.getAttribute('data-claim-cat');
+            card.classList.toggle('hidden', cat !== 'all' && c !== cat);
+          });
+        });
+      });
+
+      // Screen 3: Overview Application Selector & History Search
+      function selectOverviewApp(refId) {
+        const d = OVERVIEW_DATA[refId];
+        if (!d) return;
+        document.querySelectorAll('.ov-selector').forEach(c => {
+          c.classList.remove('border-2', 'border-[#9A3B1E]');
+          c.classList.add('border', 'border-[#EAE6DF]');
+        });
+        const active = document.getElementById(`ov-card-${refId}`);
+        if (active) {
+          active.classList.remove('border', 'border-[#EAE6DF]');
+          active.classList.add('border-2', 'border-[#9A3B1E]');
+        }
+        document.getElementById('ov-breadcrumb-id').textContent = refId;
+        document.getElementById('ov-docket-sub').textContent = `Claim Docket ${refId}`;
+        document.getElementById('ov-stage-pill').textContent = d.stagePill;
+        document.getElementById('ov-portal-status').textContent = d.portalStatus;
+        document.getElementById('ov-detail-badge').textContent = d.badge;
+        document.getElementById('ov-detail-ref').textContent = d.ref;
+        document.getElementById('ov-detail-amount-pill').textContent = d.amountPill;
+        document.getElementById('ov-detail-title').textContent = d.title;
+        document.getElementById('ov-detail-category').textContent = d.category;
+        document.getElementById('ov-detail-desc').textContent = d.desc;
+        document.getElementById('ov-detail-endorser').textContent = d.endorser;
+        document.getElementById('ov-detail-course').textContent = d.course;
+      }
+
+      document.querySelectorAll('[data-overview-select]').forEach(el => {
+        el.addEventListener('click', () => {
+          selectOverviewApp(el.getAttribute('data-overview-select'));
+        });
+      });
+
+      document.getElementById('history-search').addEventListener('input', (e) => {
+        const term = e.target.value.toLowerCase();
+        document.querySelectorAll('.hist-item').forEach(item => {
+          item.classList.toggle('hidden', !item.textContent.toLowerCase().includes(term));
+        });
+      });
+
+      // Screen 4 -> Screen 5
+      document.getElementById('btn-pre-next').addEventListener('click', () => {
+        if (!document.getElementById('pre-ack-check').checked) {
+          showToast('Please acknowledge the pre-submission declaration.');
+          return;
+        }
+        showScreen('screen-5');
+      });
+
+      // Screen 5: Form Interactions & Shipping Cap Validation
+      document.getElementById('f-year').addEventListener('change', (e) => {
+        const g = document.getElementById('f-grad-prog');
+        const isGrad = e.target.value === '2025 Graduate';
+        g.disabled = !isGrad;
+        if (!isGrad) g.value = '';
+      });
+
+      document.getElementById('btn-toggle-tier').addEventListener('click', (e) => {
+        const sel = document.getElementById('f-tier-select');
+        const isHidden = sel.classList.toggle('hidden');
+        e.currentTarget.setAttribute('aria-expanded', String(!isHidden));
+      });
+
+      document.getElementById('f-tier-select').addEventListener('change', (e) => {
+        if (!e.target.value) return;
+        const [title, url] = e.target.value.split('|');
+        document.getElementById('f-comp-title').value = title;
+        document.getElementById('f-comp-url').value = url;
+      });
+
+      function recalculateClaim() {
+        const cur = document.getElementById('f-currency').value;
+        const rate = CURRENCY_RATES[cur] || 1;
+        const feeOrig = parseFloat(document.getElementById('f-entry-fee').value) || 0;
+        const feeHkd = Math.round(feeOrig * rate);
+        const shipChecked = document.getElementById('f-shipping-check').checked;
+        const shipHkd = shipChecked ? (parseFloat(document.getElementById('f-shipping-amount').value) || 0) : 0;
+        const total = feeHkd + shipHkd;
+        const postBal = Math.max(0, 14200 - total);
+
+        document.getElementById('f-entry-hkd').textContent = `HK$ ${feeHkd.toLocaleString()}`;
+        document.getElementById('f-total-claim').textContent = `HK$ ${total.toLocaleString()}`;
+        document.getElementById('f-post-balance').textContent = `Post-claim balance: HK$ ${postBal.toLocaleString()}`;
+      }
+
+      function validateShippingAndCalc() {
+        const shipInput = document.getElementById('f-shipping-amount');
+        const errMsg = document.getElementById('shipping-error-msg');
+        const calcStatus = document.getElementById('f-calc-status');
+        const shipVal = parseFloat(shipInput.value) || 0;
+
+        if (shipVal > 1000) {
+          errMsg.classList.remove('hidden');
+          shipInput.classList.add('border-[#DC2626]', 'bg-[#FEF2F2]', 'text-[#B91C1C]');
+          shipInput.setAttribute('aria-invalid', 'true');
+          calcStatus.textContent = 'Exceeds HK$1,000 Shipping Cap';
+          calcStatus.className = 'px-[8px] py-[4px] rounded-[4px] bg-[#FEE2E2] text-[#B91C1C] font-bold text-[10px]';
+        } else {
+          errMsg.classList.add('hidden');
+          shipInput.classList.remove('border-[#DC2626]', 'bg-[#FEF2F2]', 'text-[#B91C1C]');
+          shipInput.removeAttribute('aria-invalid');
+          calcStatus.textContent = 'Within HK$1,000 Shipping Cap';
+          calcStatus.className = 'px-[8px] py-[4px] rounded-[4px] bg-[#D1FAE5] text-[#065F46] font-bold text-[10px]';
+        }
+        recalculateClaim();
+        return shipVal <= 1000;
+      }
+
+      document.getElementById('f-currency').addEventListener('change', recalculateClaim);
+      document.getElementById('f-entry-fee').addEventListener('input', recalculateClaim);
+      document.getElementById('f-shipping-amount').addEventListener('input', validateShippingAndCalc);
+      document.getElementById('f-shipping-check').addEventListener('change', (e) => {
+        const inp = document.getElementById('f-shipping-amount');
+        inp.disabled = !e.target.checked;
+        if (!e.target.checked) inp.value = 0;
+        validateShippingAndCalc();
+      });
+
+      document.getElementById('claim-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const formErr = document.getElementById('form-submit-error');
+        const shipValid = validateShippingAndCalc();
+
+        if (!shipValid) {
+          formErr.textContent = 'Submission blocked: Prototype shipping amount cannot exceed HK$1,000. Please adjust the shipping amount to HK$1,000 or less.';
+          formErr.classList.remove('hidden');
+          document.getElementById('f-shipping-amount').focus();
+          return;
+        }
+        formErr.classList.add('hidden');
+
+        const cur = document.getElementById('f-currency').value;
+        const rate = CURRENCY_RATES[cur] || 1;
+        const feeHkd = Math.round((parseFloat(document.getElementById('f-entry-fee').value) || 0) * rate);
+        const shipHkd = document.getElementById('f-shipping-check').checked ? (parseFloat(document.getElementById('f-shipping-amount').value) || 0) : 0;
+        const total = feeHkd + shipHkd;
+
+        document.getElementById('s6-comp').textContent = document.getElementById('f-comp-title').value;
+        document.getElementById('s6-proj').textContent = `"${document.getElementById('f-proj-title').value}"`;
+        document.getElementById('s6-tutor').textContent = document.getElementById('f-tutor').value;
+        document.getElementById('s6-applicant').textContent = `${document.getElementById('f-givenname').value} ${document.getElementById('f-surname').value} (${document.getElementById('f-studentid').value})`;
+        document.getElementById('s6-amount').textContent = `HK$ ${total.toLocaleString()}`;
+        document.getElementById('s6-breakdown').textContent = `Entry Fee (HK$ ${feeHkd.toLocaleString()}) + Shipping (HK$ ${shipHkd.toLocaleString()})`;
+        document.getElementById('s6-ref').textContent = `#SD-2026-SUB-${Math.floor(1000 + Math.random() * 9000)}`;
+
+        showScreen('screen-6');
+      });
+
+      // Drafts Resume
+      document.querySelectorAll('.resume-draft-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const fee = Number(btn.getAttribute('data-draft-fee'));
+          const ship = Number(btn.getAttribute('data-draft-ship'));
+          document.getElementById('f-comp-title').value = btn.getAttribute('data-draft-comp');
+          document.getElementById('f-proj-title').value = btn.getAttribute('data-draft-proj');
+          document.getElementById('f-currency').value = 'HKD';
+          document.getElementById('f-entry-fee').value = fee;
+          document.getElementById('f-shipping-check').checked = ship > 0;
+          document.getElementById('f-shipping-amount').value = ship;
+          document.getElementById('f-shipping-amount').disabled = ship === 0;
+          validateShippingAndCalc();
+          showScreen('screen-5');
+        });
+      });
+
+      // Screen 8: FAQ Accordions, Category Filter & Search
+      function filterFaq() {
+        const term = (document.getElementById('faq-search').value || '').toLowerCase();
+        document.querySelectorAll('.faq-item').forEach(item => {
+          const catMatch = currentFaqCat === 'all' || item.getAttribute('data-cat') === currentFaqCat;
+          const textMatch = item.textContent.toLowerCase().includes(term);
+          item.classList.toggle('hidden', !(catMatch && textMatch));
+        });
+      }
+
+      document.getElementById('faq-search').addEventListener('input', filterFaq);
+      document.querySelectorAll('.faq-cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          currentFaqCat = btn.getAttribute('data-faq-cat');
+          document.querySelectorAll('.faq-cat-btn').forEach(b => {
+            b.classList.remove('bg-[#9A3B1E]', 'text-[#FFFFFF]');
+            b.classList.add('bg-[#FAF8F5]', 'text-[#475569]');
+          });
+          btn.classList.add('bg-[#9A3B1E]', 'text-[#FFFFFF]');
+          btn.classList.remove('bg-[#FAF8F5]', 'text-[#475569]');
+          filterFaq();
+        });
+      });
+
+      document.querySelectorAll('.faq-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const answer = btn.nextElementSibling;
+          const chevron = btn.querySelector('.faq-chevron');
+          const willOpen = answer.classList.contains('hidden');
+          answer.classList.toggle('hidden');
+          chevron.textContent = willOpen ? '▴' : '▾';
+          btn.setAttribute('aria-expanded', String(willOpen));
+        });
+      });
+
+      // Screen 9: Bank Account Show/Hide & Modify
+      function getMaskedBankNumber(numStr) {
+        const clean = numStr.replace(/\s+/g, '');
+        const last4 = clean.slice(-4) || '0000';
+        return `•••• •••• •••• ${last4}`;
+      }
+
+      function renderBankProfile() {
+        const clean = bankProfile.number.replace(/\s+/g, '');
+        const last4 = clean.slice(-4) || '0000';
+
+        document.getElementById('bank-display-name').textContent = bankProfile.name;
+        document.getElementById('bank-display-beneficiary').textContent = bankProfile.beneficiary;
+        document.getElementById('bank-display-number').textContent = bankProfile.visible
+          ? bankProfile.number
+          : getMaskedBankNumber(bankProfile.number);
+
+        const toggleBtn = document.getElementById('btn-toggle-bank-vis');
+        document.getElementById('bank-vis-label').textContent = bankProfile.visible ? 'Hide' : 'Show';
+        toggleBtn.setAttribute('aria-pressed', String(bankProfile.visible));
+        toggleBtn.setAttribute('aria-label', bankProfile.visible ? 'Hide bank account number' : 'Show full bank account number');
+        document.getElementById('bank-eye-icon').innerHTML = bankProfile.visible
+          ? '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"/>'
+          : '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>';
+
+        document.getElementById('dash-bank-summary').innerHTML = `${bankProfile.name} <span class="text-[#525E70] font-normal">&bull;&bull; ${last4}</span>`;
+        document.getElementById('modal-bank-input').value = `${bankProfile.name} •••• ${last4} (Verified)`;
+      }
+
+      function toggleBankEdit(forceState) {
+        const form = document.getElementById('bank-edit-form');
+        const err = document.getElementById('bank-edit-error');
+        const editBtn = document.getElementById('btn-edit-bank');
+        const willShow = typeof forceState === 'boolean' ? forceState : form.classList.contains('hidden');
+
+        err.classList.add('hidden');
+        if (willShow) {
+          document.getElementById('edit-bank-name').value = bankProfile.name;
+          document.getElementById('edit-bank-number').value = bankProfile.number;
+          document.getElementById('edit-bank-beneficiary').value = bankProfile.beneficiary;
+          form.classList.remove('hidden');
+          editBtn.setAttribute('aria-expanded', 'true');
+          document.getElementById('edit-bank-number').focus();
+        } else {
+          form.classList.add('hidden');
+          editBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      document.getElementById('btn-toggle-bank-vis').addEventListener('click', () => {
+        bankProfile.visible = !bankProfile.visible;
+        renderBankProfile();
+      });
+
+      document.getElementById('btn-edit-bank').addEventListener('click', () => toggleBankEdit());
+      document.getElementById('btn-cancel-bank-edit').addEventListener('click', () => toggleBankEdit(false));
+
+      document.getElementById('bank-edit-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const newName = document.getElementById('edit-bank-name').value.trim();
+        const newNumber = document.getElementById('edit-bank-number').value.trim();
+        const newBeneficiary = document.getElementById('edit-bank-beneficiary').value.trim();
+        const err = document.getElementById('bank-edit-error');
+
+        const digitsOnly = newNumber.replace(/[^0-9]/g, '');
+        if (digitsOnly.length < 6 || !newBeneficiary) {
+          err.textContent = 'Please enter a valid bank account number (at least 6 digits) and beneficiary name.';
+          err.classList.remove('hidden');
+          return;
+        }
+
+        err.classList.add('hidden');
+        bankProfile.name = newName;
+        bankProfile.number = newNumber;
+        bankProfile.beneficiary = newBeneficiary;
+
+        renderBankProfile();
+        toggleBankEdit(false);
+        showToast('Autopay bank account details updated successfully.');
+      });
+
+      // Receipt Modal Listeners
+      const receiptModal = document.getElementById('receipt-modal');
+      function closeReceiptModal() { receiptModal.classList.add('hidden'); }
+      document.querySelectorAll('[data-open-receipt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById('modal-claim-id').textContent = btn.getAttribute('data-open-receipt');
+          receiptModal.classList.remove('hidden');
+        });
+      });
+      document.getElementById('btn-close-receipt-x').addEventListener('click', closeReceiptModal);
+      document.getElementById('btn-cancel-receipt').addEventListener('click', closeReceiptModal);
+      document.getElementById('btn-submit-receipt').addEventListener('click', () => {
+        closeReceiptModal();
+        showToast('Receipts uploaded for verification.');
+      });
+
+      // Initialize state
+      recalculateClaim();
+      renderBankProfile();
+    });
+  </script>
+</body>
+</html>
